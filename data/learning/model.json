@@ -26,12 +26,12 @@
   {
    "decile": 4,
    "prob": 0.491,
-   "n": 11515
+   "n": 11514
   },
   {
    "decile": 5,
    "prob": 0.491,
-   "n": 11477
+   "n": 11475
   },
   {
    "decile": 6,
@@ -41,7 +41,7 @@
   {
    "decile": 7,
    "prob": 0.491,
-   "n": 11550
+   "n": 11553
   },
   {
    "decile": 8,
@@ -51,12 +51,12 @@
   {
    "decile": 9,
    "prob": 0.493,
-   "n": 11529
+   "n": 11527
   },
   {
    "decile": 10,
    "prob": 0.501,
-   "n": 11733
+   "n": 11734
   }
  ],
  "tried": [
@@ -65,7 +65,7 @@
   "Learned weights for each market",
   "Signals passing the study rule, each market"
  ],
- "updated": "2026-11-12",
+ "updated": "2026-12-02",
  "changes": [
   {
    "date": "2026-10-29",
