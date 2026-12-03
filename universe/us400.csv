@@ -49,10 +49,10 @@ BILL,Bill Holdings,Information Technology,US,1786352,bill,S&P 400
 BIO,Bio-Rad Laboratories,Health Care,US,12208,bio,S&P 400
 BMRN,BioMarin Pharmaceutical,Health Care,US,1048477,bmrn,S&P 400
 BJ,BJ's Wholesale Club,Consumer Staples,US,1531152,bj,S&P 400
-BKH,Black Hills Corporation,Utilities,US,1130464,bkh,S&P 400
 BAH,Booz Allen Hamilton,Industrials,US,1443646,bah,S&P 400
 BWA,BorgWarner,Consumer Discretionary,US,908255,bwa,S&P 400
 BYD,Boyd Gaming,Consumer Discretionary,US,906553,byd,S&P 400
+HZN,Bright Horizon Energy Corporation,Utilities,US,1130464,hzn,S&P 400
 BHF,Brighthouse Financial,Financials,US,1685040,bhf,S&P 400
 BTSG,BrightSpring Health Services,Health Care,US,1865782,btsg,S&P 400
 BCO,Brink's,Industrials,US,78890,bco,S&P 400
@@ -72,6 +72,7 @@ CAVA,Cava Group,Consumer Discretionary,US,1639438,cava,S&P 400
 CELH,Celsius Holdings,Consumer Staples,US,1341766,celh,S&P 400
 CHE,Chemed Corp.,Health Care,US,19584,che,S&P 400
 CHWY,Chewy,Consumer Discretionary,US,1766502,chwy,S&P 400
+CHYM,Chime Financial,Financials,US,1795586,chym,S&P 400
 CHH,Choice Hotels,Consumer Discretionary,US,1046311,chh,S&P 400
 CHRD,Chord Energy,Energy,US,1486159,chrd,S&P 400
 CHDN,Churchill Downs Inc.,Consumer Discretionary,US,20212,chdn,S&P 400
@@ -251,7 +252,6 @@ NEU,NewMarket Corporation,Materials,US,1282637,neu,S&P 400
 NXST,Nexstar Media Group,Communication Services,US,1142417,nxst,S&P 400
 NXT,Nextpower,Industrials,US,1852131,nxt,S&P 400
 NNN,NNN Reit,Real Estate,US,751364,nnn,S&P 400
-NWE,NorthWestern Energy,Utilities,US,1993004,nwe,S&P 400
 NOV,NOV Inc.,Energy,US,1021860,nov,S&P 400
 NOVT,Novanta,Information Technology,US,1076930,novt,S&P 400
 NTNX,Nutanix,Information Technology,US,1618732,ntnx,S&P 400
@@ -346,7 +346,6 @@ FTI,TechnipFMC,Energy,US,1681459,fti,S&P 400
 THC,Tenet Health,Health Care,US,70318,thc,S&P 400
 TEX,Terex,Industrials,US,97216,tex,S&P 400
 TTEK,Tetra Tech,Industrials,US,831641,ttek,S&P 400
-TCBI,Texas Capital Bancshares,Financials,US,1077428,tcbi,S&P 400
 TXRH,Texas Roadhouse,Consumer Discretionary,US,1289460,txrh,S&P 400
 MZTI,The Marzetti Company,Consumer Staples,US,57515,mzti,S&P 400
 THO,Thor Industries,Consumer Discretionary,US,730263,tho,S&P 400
