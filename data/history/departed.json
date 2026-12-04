@@ -1881,9 +1881,10 @@
 "why": "7 of 7 quarter-ends agree"
 },
 "AEGN": {
+"ok": true,
 "ticker": "AEGN",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "45 of 45 quarter-ends agree"
 },
 "AEL": {
 "ticker": "AEL",
@@ -1952,7 +1953,7 @@
 },
 "AMAG": {
 "ticker": "AMAG",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "AMBC": {
@@ -2027,7 +2028,7 @@
 },
 "ARB": {
 "ticker": "ARB",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "ARCH": {
@@ -2042,7 +2043,7 @@
 },
 "ARG": {
 "ticker": "ARG",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "ARI": {
@@ -2057,13 +2058,19 @@
 },
 "ARQL": {
 "ticker": "ARQL",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"ARQT": {
+"ok": true,
+"ticker": "ARQT",
+"why": "1 of 1 quarter-ends agree"
+},
 "ARRS": {
+"ok": true,
 "ticker": "ARRS",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "39 of 39 quarter-ends agree"
 },
 "ASGN": {
 "ticker": "ASGN",
@@ -2087,13 +2094,18 @@
 },
 "ATMI": {
 "ticker": "ATMI",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "ATNI": {
 "ok": true,
 "ticker": "ATNI",
 "why": "19 of 19 quarter-ends agree"
+},
+"ATRC": {
+"ok": true,
+"ticker": "ATRC",
+"why": "1 of 1 quarter-ends agree"
 },
 "ATW": {
 "ticker": "ATW",
@@ -2135,6 +2147,11 @@
 "tries": 3,
 "why": "no prices"
 },
+"AXTI": {
+"ok": true,
+"ticker": "AXTI",
+"why": "1 of 1 quarter-ends agree"
+},
 "AZPN": {
 "ticker": "AZPN",
 "tries": 3,
@@ -2162,7 +2179,7 @@
 },
 "BCSI": {
 "ticker": "BCSI",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "BDN": {
@@ -2172,7 +2189,7 @@
 },
 "BEAT": {
 "ticker": "BEAT",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "BELFB": {
@@ -2207,7 +2224,7 @@
 },
 "BHC": {
 "ticker": "BHC",
-"tries": 2,
+"tries": 3,
 "why": "0 of 5 quarter-ends agree"
 },
 "BHLB": {
@@ -2219,6 +2236,11 @@
 "ticker": "BIG",
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
+},
+"BKH": {
+"ticker": "BKH",
+"tries": 1,
+"why": "only 0 quarter-ends to check"
 },
 "BKMU": {
 "ticker": "BKMU",
@@ -2252,12 +2274,12 @@
 },
 "BLUD": {
 "ticker": "BLUD",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "BNED": {
 "ticker": "BNED",
-"tries": 2,
+"tries": 3,
 "why": "0 of 25 quarter-ends agree"
 },
 "BNNY": {
@@ -2297,7 +2319,7 @@
 },
 "CAA": {
 "ticker": "CAA",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CABO": {
@@ -2307,7 +2329,7 @@
 },
 "CACB": {
 "ticker": "CACB",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CADE": {
@@ -2322,7 +2344,7 @@
 },
 "CAMP": {
 "ticker": "CAMP",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "CARA": {
@@ -2347,7 +2369,7 @@
 },
 "CBL": {
 "ticker": "CBL",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "CBM": {
@@ -2392,7 +2414,7 @@
 },
 "CERN": {
 "ticker": "CERN",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CEVA": {
@@ -2412,7 +2434,7 @@
 },
 "CHHP": {
 "ticker": "CHHP",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CHK": {
@@ -2431,9 +2453,10 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "CHSI": {
+"ok": true,
 "ticker": "CHSI",
 "tries": 2,
-"why": "no prices"
+"why": "14 of 14 quarter-ends agree"
 },
 "CHSP": {
 "ticker": "CHSP",
@@ -2531,9 +2554,10 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "CONE": {
+"ok": true,
 "ticker": "CONE",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "18 of 18 quarter-ends agree"
 },
 "CONN": {
 "ticker": "CONN",
@@ -2547,7 +2571,7 @@
 },
 "CORE": {
 "ticker": "CORE",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CPE": {
@@ -2556,9 +2580,10 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "CPLA": {
+"ok": true,
 "ticker": "CPLA",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "36 of 36 quarter-ends agree"
 },
 "CPRI": {
 "ok": true,
@@ -2582,7 +2607,7 @@
 },
 "CRAY": {
 "ticker": "CRAY",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CRMT": {
@@ -2622,12 +2647,12 @@
 },
 "CTB": {
 "ticker": "CTB",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CTCT": {
 "ticker": "CTCT",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CTKB": {
@@ -2636,13 +2661,14 @@
 "why": "12 of 12 quarter-ends agree"
 },
 "CTLT": {
+"ok": true,
 "ticker": "CTLT",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "18 of 18 quarter-ends agree"
 },
 "CUDA": {
 "ticker": "CUDA",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CUTR": {
@@ -2652,7 +2678,7 @@
 },
 "CVEO": {
 "ticker": "CVEO",
-"tries": 2,
+"tries": 3,
 "why": "0 of 2 quarter-ends agree"
 },
 "CVET": {
@@ -2682,7 +2708,7 @@
 },
 "CYMI": {
 "ticker": "CYMI",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "CYNO": {
@@ -2740,6 +2766,11 @@
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"DK": {
+"ok": true,
+"ticker": "DK",
+"why": "1 of 1 quarter-ends agree"
+},
 "DMND": {
 "ticker": "DMND",
 "tries": 3,
@@ -2747,17 +2778,18 @@
 },
 "DNB": {
 "ticker": "DNB",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "DNKN": {
+"ok": true,
 "ticker": "DNKN",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "20 of 20 quarter-ends agree"
 },
 "DO": {
 "ticker": "DO",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "DOUG": {
@@ -2767,7 +2799,7 @@
 },
 "DPLO": {
 "ticker": "DPLO",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "DRC": {
@@ -2802,7 +2834,7 @@
 },
 "ECOL": {
 "ticker": "ECOL",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "EDR": {
@@ -2811,9 +2843,10 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "EFII": {
+"ok": true,
 "ticker": "EFII",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "24 of 24 quarter-ends agree"
 },
 "EGHT": {
 "ok": true,
@@ -2857,7 +2890,7 @@
 },
 "ENDP": {
 "ticker": "ENDP",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "ENTA": {
@@ -2877,7 +2910,7 @@
 },
 "ENZB": {
 "ticker": "ENZB",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "EPAY": {
@@ -2886,14 +2919,16 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "ESL": {
+"ok": true,
 "ticker": "ESL",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "38 of 38 quarter-ends agree"
 },
 "ESND": {
+"ok": true,
 "ticker": "ESND",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "38 of 38 quarter-ends agree"
 },
 "ETD": {
 "ok": true,
@@ -2907,12 +2942,12 @@
 },
 "EV": {
 "ticker": "EV",
-"tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"tries": 3,
+"why": "only 0 quarter-ends to check"
 },
 "EXAM": {
 "ticker": "EXAM",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "EXAR": {
@@ -2967,22 +3002,28 @@
 },
 "FLOW": {
 "ticker": "FLOW",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "FMBI": {
+"ok": true,
 "ticker": "FMBI",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "28 of 28 quarter-ends agree"
 },
 "FNBC": {
 "ticker": "FNBC",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "FNGN": {
 "ticker": "FNGN",
 "tries": 3,
+"why": "no prices from Yahoo or Tiingo"
+},
+"FOE": {
+"ticker": "FOE",
+"tries": 1,
 "why": "no prices from Yahoo or Tiingo"
 },
 "FOR": {
@@ -3007,7 +3048,12 @@
 },
 "FRGI": {
 "ticker": "FRGI",
-"tries": 2,
+"tries": 3,
+"why": "no prices from Yahoo or Tiingo"
+},
+"FSB": {
+"ticker": "FSB",
+"tries": 1,
 "why": "no prices from Yahoo or Tiingo"
 },
 "FSP": {
@@ -3077,12 +3123,12 @@
 },
 "GIMO": {
 "ticker": "GIMO",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "GK": {
 "ticker": "GK",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "GLBR": {
@@ -3097,7 +3143,7 @@
 },
 "GLIBA": {
 "ticker": "GLIBA",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "GMS": {
@@ -3107,7 +3153,7 @@
 },
 "GNBC": {
 "ticker": "GNBC",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "GOGO": {
@@ -3141,9 +3187,10 @@
 "why": "4 of 4 quarter-ends agree"
 },
 "GWB": {
+"ok": true,
 "ticker": "GWB",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "21 of 21 quarter-ends agree"
 },
 "GWR": {
 "ticker": "GWR",
@@ -3202,7 +3249,7 @@
 },
 "HITK": {
 "ticker": "HITK",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "HLX": {
@@ -3247,7 +3294,7 @@
 },
 "HPR": {
 "ticker": "HPR",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "HRC": {
@@ -3262,7 +3309,7 @@
 },
 "HSH": {
 "ticker": "HSH",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "HSII": {
@@ -3282,12 +3329,12 @@
 },
 "HTCH": {
 "ticker": "HTCH",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "HTSI": {
 "ticker": "HTSI",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "HTZ": {
@@ -3337,8 +3384,13 @@
 },
 "IN": {
 "ticker": "IN",
-"tries": 2,
+"tries": 3,
 "why": "no prices"
+},
+"INDV": {
+"ticker": "INDV",
+"tries": 1,
+"why": "only 0 quarter-ends to check"
 },
 "INFA": {
 "ticker": "INFA",
@@ -3392,7 +3444,7 @@
 },
 "IQNT": {
 "ticker": "IQNT",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "IRBT": {
@@ -3415,6 +3467,11 @@
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"ITGR": {
+"ok": true,
+"ticker": "ITGR",
+"why": "68 of 68 quarter-ends agree"
+},
 "ITOS": {
 "ticker": "ITOS",
 "tries": 3,
@@ -3422,7 +3479,7 @@
 },
 "IVAC": {
 "ticker": "IVAC",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "IVR": {
@@ -3457,7 +3514,7 @@
 },
 "JOAN": {
 "ticker": "JOAN",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "JRVR": {
@@ -3486,9 +3543,10 @@
 "why": "no prices"
 },
 "KDN": {
+"ok": true,
 "ticker": "KDN",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "18 of 18 quarter-ends agree"
 },
 "KELYA": {
 "ok": true,
@@ -3497,23 +3555,28 @@
 },
 "KEM": {
 "ticker": "KEM",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "KID": {
 "ticker": "KID",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "KKD": {
 "ticker": "KKD",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "KLG": {
 "ticker": "KLG",
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
+},
+"KLXE": {
+"ok": true,
+"ticker": "KLXE",
+"why": "6 of 6 quarter-ends agree"
 },
 "KND": {
 "ticker": "KND",
@@ -3522,7 +3585,7 @@
 },
 "KODK": {
 "ticker": "KODK",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "KOPN": {
@@ -3547,7 +3610,7 @@
 },
 "LABL": {
 "ticker": "LABL",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "LANC": {
@@ -3587,7 +3650,7 @@
 },
 "LM": {
 "ticker": "LM",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "LMNX": {
@@ -3602,7 +3665,7 @@
 },
 "LNCR": {
 "ticker": "LNCR",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "LNW": {
@@ -3627,7 +3690,7 @@
 },
 "LPNT": {
 "ticker": "LPNT",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "LPSN": {
@@ -3656,9 +3719,15 @@
 "why": "only 0 quarter-ends to check"
 },
 "LTXB": {
+"ok": true,
 "ticker": "LTXB",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "28 of 28 quarter-ends agree"
+},
+"LXP": {
+"ok": true,
+"ticker": "LXP",
+"why": "68 of 68 quarter-ends agree"
 },
 "LXU": {
 "ticker": "LXU",
@@ -3762,18 +3831,19 @@
 },
 "MHLA": {
 "ticker": "MHLA",
-"tries": 2,
+"tries": 3,
 "why": "1 of 9 quarter-ends agree"
 },
 "MIK": {
 "ticker": "MIK",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "MINI": {
+"ok": true,
 "ticker": "MINI",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "43 of 43 quarter-ends agree"
 },
 "MLAB": {
 "ok": true,
@@ -3897,7 +3967,7 @@
 },
 "NCIT": {
 "ticker": "NCIT",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "NCR": {
@@ -3917,7 +3987,7 @@
 },
 "NFP": {
 "ticker": "NFP",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "NKTR": {
@@ -3985,6 +4055,11 @@
 "ticker": "NVRI",
 "why": "24 of 24 quarter-ends agree"
 },
+"NWE": {
+"ok": true,
+"ticker": "NWE",
+"why": "63 of 63 quarter-ends agree"
+},
 "NXGN": {
 "ticker": "NXGN",
 "tries": 3,
@@ -4007,7 +4082,7 @@
 },
 "OCLR": {
 "ticker": "OCLR",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "ODP": {
@@ -4046,13 +4121,14 @@
 "why": "no prices"
 },
 "OMX": {
+"ok": true,
 "ticker": "OMX",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "18 of 18 quarter-ends agree"
 },
 "ONE": {
 "ticker": "ONE",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "ONL": {
@@ -4087,7 +4163,7 @@
 },
 "OSG": {
 "ticker": "OSG",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "OSPN": {
@@ -4125,6 +4201,11 @@
 "ticker": "PCH",
 "why": "26 of 26 quarter-ends agree"
 },
+"PCRX": {
+"ok": true,
+"ticker": "PCRX",
+"why": "29 of 29 quarter-ends agree"
+},
 "PDCE": {
 "ticker": "PDCE",
 "tries": 3,
@@ -4137,7 +4218,7 @@
 },
 "PENX": {
 "ticker": "PENX",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "PERY": {
@@ -4147,7 +4228,7 @@
 },
 "PGNX": {
 "ticker": "PGNX",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "PGTI": {
@@ -4176,13 +4257,14 @@
 "why": "15 of 15 quarter-ends agree"
 },
 "PLCM": {
+"ok": true,
 "ticker": "PLCM",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "29 of 29 quarter-ends agree"
 },
 "PLKI": {
 "ticker": "PLKI",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "PNM": {
@@ -4215,6 +4297,11 @@
 "ticker": "PRAA",
 "why": "27 of 27 quarter-ends agree"
 },
+"PRAH": {
+"ok": true,
+"ticker": "PRAH",
+"why": "11 of 11 quarter-ends agree"
+},
 "PRET": {
 "ticker": "PRET",
 "tries": 3,
@@ -4225,6 +4312,11 @@
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"PRSP": {
+"ticker": "PRSP",
+"tries": 1,
+"why": "no prices from Yahoo or Tiingo"
+},
 "PSEC": {
 "ok": true,
 "ticker": "PSEC",
@@ -4232,7 +4324,7 @@
 },
 "PSS": {
 "ticker": "PSS",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "PSTG": {
@@ -4246,9 +4338,10 @@
 "why": "24 of 24 quarter-ends agree"
 },
 "PXP": {
+"ok": true,
 "ticker": "PXP",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "16 of 16 quarter-ends agree"
 },
 "PYYX": {
 "ticker": "PYYX",
@@ -4257,18 +4350,19 @@
 },
 "QEP": {
 "ticker": "QEP",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "QHCCQ": {
 "ticker": "QHCCQ",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "QLGC": {
+"ok": true,
 "ticker": "QLGC",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "2 of 2 quarter-ends agree"
 },
 "QRVO": {
 "ticker": "QRVO",
@@ -4277,7 +4371,7 @@
 },
 "QSFT": {
 "ticker": "QSFT",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "QURE": {
@@ -4285,9 +4379,14 @@
 "ticker": "QURE",
 "why": "4 of 4 quarter-ends agree"
 },
+"RAMP": {
+"ok": true,
+"ticker": "RAMP",
+"why": "32 of 32 quarter-ends agree"
+},
 "RAVN": {
 "ticker": "RAVN",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "RBCN": {
@@ -4297,7 +4396,7 @@
 },
 "RBN": {
 "ticker": "RBN",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "RC": {
@@ -4315,6 +4414,11 @@
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"REGI": {
+"ticker": "REGI",
+"tries": 1,
+"why": "no prices from Yahoo or Tiingo"
+},
 "REI": {
 "ok": true,
 "ticker": "REI",
@@ -4322,7 +4426,7 @@
 },
 "REXX": {
 "ticker": "REXX",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "RGNX": {
@@ -4341,9 +4445,10 @@
 "why": "25 of 25 quarter-ends agree"
 },
 "RGS": {
+"ok": true,
 "ticker": "RGS",
 "tries": 2,
-"why": "0 of 47 quarter-ends agree"
+"why": "47 of 47 quarter-ends agree"
 },
 "RILY": {
 "ok": true,
@@ -4352,7 +4457,7 @@
 },
 "RJET": {
 "ticker": "RJET",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "RMAX": {
@@ -4387,7 +4492,7 @@
 },
 "RRD": {
 "ticker": "RRD",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "RRGB": {
@@ -4405,15 +4510,21 @@
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"RUSHB": {
+"ok": true,
+"ticker": "RUSHB",
+"why": "1 of 1 quarter-ends agree"
+},
 "RUTH": {
 "ticker": "RUTH",
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "RVBD": {
+"ok": true,
 "ticker": "RVBD",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "17 of 17 quarter-ends agree"
 },
 "RWT": {
 "ok": true,
@@ -4452,22 +4563,22 @@
 },
 "SCAI": {
 "ticker": "SCAI",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SCLN": {
 "ticker": "SCLN",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SCMP": {
 "ticker": "SCMP",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SCOO": {
 "ticker": "SCOO",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "SCOR": {
@@ -4497,7 +4608,7 @@
 },
 "SFD": {
 "ticker": "SFD",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "SFG": {
@@ -4507,7 +4618,7 @@
 },
 "SFLY": {
 "ticker": "SFLY",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SGH": {
@@ -4527,12 +4638,12 @@
 },
 "SHYF": {
 "ticker": "SHYF",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SIGM": {
 "ticker": "SIGM",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SIRO": {
@@ -4546,9 +4657,10 @@
 "why": "4 of 21 quarter-ends agree"
 },
 "SIVB": {
+"ok": true,
 "ticker": "SIVB",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "34 of 34 quarter-ends agree"
 },
 "SIX": {
 "ticker": "SIX",
@@ -4602,7 +4714,7 @@
 },
 "SMSI": {
 "ticker": "SMSI",
-"tries": 2,
+"tries": 3,
 "why": "0 of 11 quarter-ends agree"
 },
 "SNBR": {
@@ -4627,7 +4739,7 @@
 },
 "SNTS": {
 "ticker": "SNTS",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SNV": {
@@ -4683,7 +4795,7 @@
 },
 "SRT": {
 "ticker": "SRT",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SSI": {
@@ -4723,7 +4835,7 @@
 },
 "STL": {
 "ticker": "STL",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "STMP": {
@@ -4743,13 +4855,14 @@
 },
 "SUPX": {
 "ticker": "SUPX",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "SUSQ": {
+"ok": true,
 "ticker": "SUSQ",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "25 of 25 quarter-ends agree"
 },
 "SVC": {
 "ok": true,
@@ -4758,7 +4871,7 @@
 },
 "SVNTQ": {
 "ticker": "SVNTQ",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SVU": {
@@ -4798,7 +4911,7 @@
 },
 "SYMM": {
 "ticker": "SYMM",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "SYNH": {
@@ -4810,6 +4923,11 @@
 "ok": true,
 "ticker": "SYPR",
 "why": "0 of 1 quarter-ends agree"
+},
+"TAP": {
+"ok": true,
+"ticker": "TAP",
+"why": "1 of 1 quarter-ends agree"
 },
 "TBHC": {
 "ticker": "TBHC",
@@ -4826,10 +4944,15 @@
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"TCBI": {
+"ticker": "TCBI",
+"tries": 1,
+"why": "only 0 quarter-ends to check"
+},
 "TCF": {
 "ticker": "TCF",
-"tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"tries": 3,
+"why": "23 of 44 quarter-ends agree"
 },
 "TCMD": {
 "ok": true,
@@ -4851,6 +4974,11 @@
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
+"TENB": {
+"ok": true,
+"ticker": "TENB",
+"why": "1 of 1 quarter-ends agree"
+},
 "TG": {
 "ok": true,
 "ticker": "TG",
@@ -4868,7 +4996,7 @@
 },
 "TGX": {
 "ticker": "TGX",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "THRY": {
@@ -4888,22 +5016,22 @@
 },
 "TIVO": {
 "ticker": "TIVO",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "TLAB": {
 "ticker": "TLAB",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "TLEO": {
 "ticker": "TLEO",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "TLRD": {
 "ticker": "TLRD",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "TMHC": {
@@ -4938,7 +5066,7 @@
 },
 "TRHC": {
 "ticker": "TRHC",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "TRUE": {
@@ -4955,6 +5083,11 @@
 "ticker": "TSRA",
 "tries": 3,
 "why": "no prices from Yahoo or Tiingo"
+},
+"TTD": {
+"ok": true,
+"ticker": "TTD",
+"why": "1 of 1 quarter-ends agree"
 },
 "TTEC": {
 "ok": true,
@@ -4983,7 +5116,7 @@
 },
 "TVPT": {
 "ticker": "TVPT",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "TVTY": {
@@ -4992,9 +5125,10 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "TWGP": {
+"ok": true,
 "ticker": "TWGP",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "20 of 20 quarter-ends agree"
 },
 "TWI": {
 "ok": true,
@@ -5017,9 +5151,10 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "TXI": {
+"ok": true,
 "ticker": "TXI",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "20 of 20 quarter-ends agree"
 },
 "TYPE": {
 "ticker": "TYPE",
@@ -5062,9 +5197,10 @@
 "why": "no prices from Yahoo or Tiingo"
 },
 "UNS": {
+"ok": true,
 "ticker": "UNS",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "21 of 21 quarter-ends agree"
 },
 "UNVR": {
 "ticker": "UNVR",
@@ -5073,7 +5209,7 @@
 },
 "USCR": {
 "ticker": "USCR",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "USNA": {
@@ -5098,12 +5234,12 @@
 },
 "VCI": {
 "ticker": "VCI",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "VG": {
 "ticker": "VG",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "VGR": {
@@ -5113,7 +5249,7 @@
 },
 "VISN": {
 "ticker": "VISN",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "VITL": {
@@ -5138,12 +5274,12 @@
 },
 "VOLT": {
 "ticker": "VOLT",
-"tries": 2,
+"tries": 3,
 "why": "only 0 quarter-ends to check"
 },
 "VOXX": {
 "ticker": "VOXX",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "VRA": {
@@ -5183,7 +5319,7 @@
 },
 "VTIV": {
 "ticker": "VTIV",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "VTLE": {
@@ -5203,7 +5339,7 @@
 },
 "WBMD": {
 "ticker": "WBMD",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "WBS": {
@@ -5213,7 +5349,7 @@
 },
 "WBSN": {
 "ticker": "WBSN",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "WCG": {
@@ -5223,18 +5359,20 @@
 },
 "WCIC": {
 "ticker": "WCIC",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "WCN": {
+"ok": true,
 "ticker": "WCN",
 "tries": 2,
-"why": "21 of 27 quarter-ends agree"
+"why": "27 of 27 quarter-ends agree"
 },
 "WDR": {
+"ok": true,
 "ticker": "WDR",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "45 of 45 quarter-ends agree"
 },
 "WETF": {
 "ticker": "WETF",
@@ -5248,7 +5386,12 @@
 },
 "WLH": {
 "ticker": "WLH",
-"tries": 2,
+"tries": 3,
+"why": "no prices from Yahoo or Tiingo"
+},
+"WLL": {
+"ticker": "WLL",
+"tries": 1,
 "why": "no prices from Yahoo or Tiingo"
 },
 "WNC": {
@@ -5302,13 +5445,14 @@
 "why": "23 of 23 quarter-ends agree"
 },
 "XEC": {
+"ok": true,
 "ticker": "XEC",
 "tries": 2,
-"why": "no prices from Yahoo or Tiingo"
+"why": "26 of 26 quarter-ends agree"
 },
 "XLS": {
 "ticker": "XLS",
-"tries": 2,
+"tries": 3,
 "why": "no prices from Yahoo or Tiingo"
 },
 "XOXO": {
@@ -5368,12 +5512,12 @@
 },
 "name:03 15 19": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:06 21 19": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:3COM": {
@@ -5710,7 +5854,7 @@
 },
 "name:AMERICAN AXLE AND MANUFACTURING A B C": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:AMERICAN CAMPUS COMMUNITIES": {
@@ -5961,7 +6105,7 @@
 },
 "name:AT NAV": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:ATC TECHNOLOGY": {
@@ -6489,7 +6633,7 @@
 },
 "name:CAPELLA EDUCATIONS": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:CAPSTEAD MORTGAGE": {
@@ -6515,7 +6659,7 @@
 },
 "name:CARE": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:CARE CAPITAL PROPERTIES": {
@@ -6982,7 +7126,7 @@
 },
 "name:CORE S AND P U S VALUE": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:CORELOGIC": {
@@ -7198,7 +7342,7 @@
 },
 "name:DESIGNER BRAND": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:DEVRY": {
@@ -7822,7 +7966,7 @@
 },
 "name:FIVE BELOW A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:FLOTEK INDUSTRIES": {
@@ -7837,7 +7981,7 @@
 },
 "name:FNB": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:FOREST OIL": {
@@ -7869,7 +8013,7 @@
 },
 "name:FORTINET A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:FORTUNE BRANDS HOME AND SECURITY": {
@@ -8535,7 +8679,7 @@
 },
 "name:INFINITY PROPERTY AND CASUALLY": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:INFINITY PROPERTY AND CASUALTY": {
@@ -8902,7 +9046,7 @@
 },
 "name:KAPSTONE PAPER AND PACKING": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:KATE SPADE AND": {
@@ -8950,7 +9094,7 @@
 },
 "name:KEYSIGHT TECHNOLOGIES A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:KID BRANDS": {
@@ -9198,7 +9342,7 @@
 },
 "name:LIVE NATION ENTERTAINMENT A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:LIVEPERSON A": {
@@ -9657,7 +9801,7 @@
 },
 "name:N A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:NANOMETRICS": {
@@ -9825,7 +9969,7 @@
 },
 "name:NORTHSTAR REALTY EUROPE": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:NORTHWEST NATURAL GAS": {
@@ -10492,7 +10636,7 @@
 },
 "name:PTC A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:PULSE ELECTRONICS": {
@@ -10945,7 +11089,7 @@
 },
 "name:SCAN SOURCE": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:SCHOOL SPECIALTY": {
@@ -11896,7 +12040,7 @@
 },
 "name:TYLER TECHNOLOGIES A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:U S CONCRETE": {
@@ -11944,7 +12088,7 @@
 },
 "name:ULTIMATE SOFTWARE A": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:ULTRATECH": {
@@ -12264,7 +12408,7 @@
 },
 "name:WASHINGTON REIT": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:WASTE CONNECTIONS": {
@@ -12405,7 +12549,7 @@
 },
 "name:WORLD WRESTLING ENTERAINMENT": {
 "cik": "",
-"tries": 1,
+"tries": 2,
 "why": "no ticker found"
 },
 "name:WP GLIMCHER": {
@@ -12485,6 +12629,6 @@
 }
 },
 "tiingo": {
-"2026-11": 250
+"2026-12": 154
 }
 }
