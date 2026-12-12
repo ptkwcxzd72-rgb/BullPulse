@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/LSE-3IN.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: 3i Infrastructure (3IN)</title>
+  <link>https://bullpulse.co.uk/app.html#LSE-3IN</link>
+  <description>Alerts for 3i Infrastructure from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>3i Infrastructure: Rank moved down 36 places to #185 (score 49)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-3IN</link>
+   <guid isPermaLink="false">2026-12-11-LSE-3IN-rank</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 36 places to #185 (score 49). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>3i Infrastructure: Rank moved down 42 places to #150 (score 57)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-3IN</link>
+   <guid isPermaLink="false">2026-12-03-LSE-3IN-rank</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 42 places to #150 (score 57). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>

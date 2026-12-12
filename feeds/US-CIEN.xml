@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-CIEN.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Ciena (CIEN)</title>
+  <link>https://bullpulse.co.uk/app.html#US-CIEN</link>
+  <description>Alerts for Ciena from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Ciena: Rank moved down 35 places to #355 (score 36)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CIEN</link>
+   <guid isPermaLink="false">2026-12-11-US-CIEN-rank</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 35 places to #355 (score 36). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Ciena: Rank moved down 40 places to #320 (score 41)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CIEN</link>
+   <guid isPermaLink="false">2026-12-08-US-CIEN-rank</guid>
+   <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 40 places to #320 (score 41). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Ciena: Rank moved down 23 places to #280 (score 47)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CIEN</link>
+   <guid isPermaLink="false">2026-12-04-US-CIEN-rank</guid>
+   <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 23 places to #280 (score 47). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Ciena: Rank moved down 27 places to #257 (score 50)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CIEN</link>
+   <guid isPermaLink="false">2026-12-03-US-CIEN-rank</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 27 places to #257 (score 50). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Ciena: Rank moved down 136 places to #253 (score 51)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CIEN</link>
+   <guid isPermaLink="false">2026-11-06-US-CIEN-rank</guid>
+   <pubDate>Fri, 06 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 136 places to #253 (score 51). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>

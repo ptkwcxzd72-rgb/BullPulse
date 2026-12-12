@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-PEG.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Public Service Enterprise Group (PEG)</title>
+  <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+  <description>Alerts for Public Service Enterprise Group from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Public Service Enterprise Group: Rank moved down 31 places to #392 (score 31)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-12-11-US-PEG-rank</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 31 places to #392 (score 31). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Public Service Enterprise Group: Rank moved down 40 places to #369 (score 33)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-12-04-US-PEG-rank</guid>
+   <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 40 places to #369 (score 33). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Public Service Enterprise Group: Closed below its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-12-04-US-PEG-trend</guid>
+   <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed below its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Public Service Enterprise Group: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-12-03-US-PEG-early</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Public Service Enterprise Group: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-12-03-US-PEG-trend</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Public Service Enterprise Group: Rank moved up 90 places to #329 (score 41)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-12-03-US-PEG-rank</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 90 places to #329 (score 41). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Public Service Enterprise Group: Rank moved up 28 places to #439 (score 21)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-11-16-US-PEG-rank</guid>
+   <pubDate>Mon, 16 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 28 places to #439 (score 21). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Public Service Enterprise Group: Unusual burst of news coverage (30-day tone -0.12)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PEG</link>
+   <guid isPermaLink="false">2026-11-13-US-PEG-news</guid>
+   <pubDate>Fri, 13 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone -0.12). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-BTU.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Peabody Energy, Inc. (BTU)</title>
+  <link>https://bullpulse.co.uk/app.html#US-BTU</link>
+  <description>Alerts for Peabody Energy, Inc. from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Peabody Energy, Inc.: Rank moved down 76 places to #971 (score 8)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BTU</link>
+   <guid isPermaLink="false">2026-12-04-US-BTU-rank</guid>
+   <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 76 places to #971 (score 8). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Peabody Energy, Inc.: Unusual burst of news coverage (30-day tone -0.22)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BTU</link>
+   <guid isPermaLink="false">2026-12-03-US-BTU-news</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone -0.22). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Peabody Energy, Inc.: Rank moved up 51 places to #895 (score 19)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BTU</link>
+   <guid isPermaLink="false">2026-12-03-US-BTU-rank</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 51 places to #895 (score 19). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Peabody Energy, Inc.: Unusual burst of news coverage (30-day tone -0.10)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BTU</link>
+   <guid isPermaLink="false">2026-11-16-US-BTU-news</guid>
+   <pubDate>Mon, 16 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone -0.10). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Peabody Energy, Inc.: Rank moved down 44 places to #972 (score 10)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BTU</link>
+   <guid isPermaLink="false">2026-11-13-US-BTU-rank</guid>
+   <pubDate>Fri, 13 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 44 places to #972 (score 10). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>

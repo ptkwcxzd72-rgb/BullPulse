@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-PWR.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Quanta Services (PWR)</title>
+  <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+  <description>Alerts for Quanta Services from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Quanta Services: Rank moved up 47 places to #219 (score 56)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-11-US-PWR-rank</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 47 places to #219 (score 56). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Closed below its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-08-US-PWR-trend</guid>
+   <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed below its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Rank moved down 52 places to #266 (score 49)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-08-US-PWR-rank</guid>
+   <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 52 places to #266 (score 49). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Rank moved down 32 places to #214 (score 56)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-04-US-PWR-rank</guid>
+   <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 32 places to #214 (score 56). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Joined the growing and turning up screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-03-US-PWR-growth</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the growing and turning up screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-03-US-PWR-early</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-03-US-PWR-trend</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Rank moved up 83 places to #182 (score 61)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-03-US-PWR-rank</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 83 places to #182 (score 61). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Rank moved up 25 places to #280 (score 48)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-11-24-US-PWR-rank</guid>
+   <pubDate>Tue, 24 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 25 places to #280 (score 48). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Rank moved down 28 places to #305 (score 44)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-11-20-US-PWR-rank</guid>
+   <pubDate>Fri, 20 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 28 places to #305 (score 44). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>

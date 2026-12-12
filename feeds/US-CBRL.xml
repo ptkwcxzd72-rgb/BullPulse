@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-CBRL.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Cracker Barrel (CBRL)</title>
+  <link>https://bullpulse.co.uk/app.html#US-CBRL</link>
+  <description>Alerts for Cracker Barrel from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Cracker Barrel: Rank moved down 26 places to #47 (score 86)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CBRL</link>
+   <guid isPermaLink="false">2026-12-11-US-CBRL-rank</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 26 places to #47 (score 86). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cracker Barrel: New results filed: revenue +3.7% year on year</title>
+   <link>https://bullpulse.co.uk/app.html#US-CBRL</link>
+   <guid isPermaLink="false">2026-12-08-US-CBRL-results</guid>
+   <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+   <description>New results filed: revenue +3.7% year on year. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cracker Barrel: Rank moved up 35 places to #11 (score 90)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CBRL</link>
+   <guid isPermaLink="false">2026-11-18-US-CBRL-rank</guid>
+   <pubDate>Wed, 18 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 35 places to #11 (score 90). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cracker Barrel: Unusual burst of news coverage (30-day tone +0.47)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CBRL</link>
+   <guid isPermaLink="false">2026-11-13-US-CBRL-news</guid>
+   <pubDate>Fri, 13 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.47). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cracker Barrel: Rank moved up 37 places to #35 (score 83)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CBRL</link>
+   <guid isPermaLink="false">2026-11-13-US-CBRL-rank</guid>
+   <pubDate>Fri, 13 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 37 places to #35 (score 83). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>

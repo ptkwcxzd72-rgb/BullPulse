@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-BNY.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: BNY Mellon (BNY)</title>
+  <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+  <description>Alerts for BNY Mellon from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>BNY Mellon: Rank moved down 61 places to #155 (score 63)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-12-11-US-BNY-rank</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 61 places to #155 (score 63). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BNY Mellon: Closed below its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-12-11-US-BNY-trend</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed below its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BNY Mellon: Unusual burst of news coverage (30-day tone +0.26)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-12-11-US-BNY-news</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.26). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BNY Mellon: Rank moved down 22 places to #100 (score 71)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-12-03-US-BNY-rank</guid>
+   <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 22 places to #100 (score 71). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BNY Mellon: Rank moved up 22 places to #62 (score 76)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-11-24-US-BNY-rank</guid>
+   <pubDate>Tue, 24 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 22 places to #62 (score 76). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BNY Mellon: Rank moved down 52 places to #89 (score 72)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-11-19-US-BNY-rank</guid>
+   <pubDate>Thu, 19 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 52 places to #89 (score 72). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BNY Mellon: Rank moved down 34 places to #57 (score 76)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-11-06-US-BNY-rank</guid>
+   <pubDate>Fri, 06 Nov 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 34 places to #57 (score 76). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BNY Mellon: Rank moved up 31 places to #47 (score 71)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BNY</link>
+   <guid isPermaLink="false">2026-10-21-US-BNY-rank</guid>
+   <pubDate>Wed, 21 Oct 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 31 places to #47 (score 71). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>
