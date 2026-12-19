@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-SPG.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Simon Property Group (SPG)</title>
+  <link>https://bullpulse.co.uk/app.html#US-SPG</link>
+  <description>Alerts for Simon Property Group from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Simon Property Group: Rank moved down 42 places to #81 (score 73)</title>
+   <link>https://bullpulse.co.uk/app.html#US-SPG</link>
+   <guid isPermaLink="false">2026-12-16-US-SPG-rank</guid>
+   <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 42 places to #81 (score 73). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>

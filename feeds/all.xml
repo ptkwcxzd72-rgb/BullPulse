@@ -1,0 +1,1410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/all.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: all alerts</title>
+  <link>https://bullpulse.co.uk/app.html</link>
+  <description>Rank moves, trend changes, new results and insider buying across the BullPulse universe.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Alliance Witan: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-ALW</link>
+   <guid isPermaLink="false">2026-12-18-LSE-ALW-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Associated British Foods: The 50-day average fell below the 200-day</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-ABF</link>
+   <guid isPermaLink="false">2026-12-18-LSE-ABF-cross</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>The 50-day average fell below the 200-day. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BP: Rank moved up 45 places to #82 (score 68)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-BP</link>
+   <guid isPermaLink="false">2026-12-18-LSE-BP-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 45 places to #82 (score 68). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BP: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-BP</link>
+   <guid isPermaLink="false">2026-12-18-LSE-BP-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BP: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-BP</link>
+   <guid isPermaLink="false">2026-12-18-LSE-BP-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Burberry Group: The 50-day average fell below the 200-day</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-BRBY</link>
+   <guid isPermaLink="false">2026-12-18-LSE-BRBY-cross</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>The 50-day average fell below the 200-day. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>F &amp; C Investment Trust: Rank moved up 47 places to #134 (score 59)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-FCIT</link>
+   <guid isPermaLink="false">2026-12-18-LSE-FCIT-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 47 places to #134 (score 59). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Investec: Rank moved down 26 places to #274 (score 28)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-INVP</link>
+   <guid isPermaLink="false">2026-12-18-LSE-INVP-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 26 places to #274 (score 28). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Pershing Square Holdings: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-PSH</link>
+   <guid isPermaLink="false">2026-12-18-LSE-PSH-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Severn Trent: Rank moved down 23 places to #135 (score 59)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-SVT</link>
+   <guid isPermaLink="false">2026-12-18-LSE-SVT-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 23 places to #135 (score 59). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>SSE plc: Rank moved down 20 places to #128 (score 60)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-SSE</link>
+   <guid isPermaLink="false">2026-12-18-LSE-SSE-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #128 (score 60). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Vodafone Group: Rank moved up 43 places to #76 (score 69)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-VOD</link>
+   <guid isPermaLink="false">2026-12-18-LSE-VOD-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 43 places to #76 (score 69). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>AVI Global Trust: Rank moved up 25 places to #252 (score 35)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-AGT</link>
+   <guid isPermaLink="false">2026-12-18-LSE-AGT-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 25 places to #252 (score 35). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>AVI Global Trust: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-AGT</link>
+   <guid isPermaLink="false">2026-12-18-LSE-AGT-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>AVI Global Trust: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-AGT</link>
+   <guid isPermaLink="false">2026-12-18-LSE-AGT-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Baillie Gifford Japan Trust: Rank moved up 73 places to #66 (score 70)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-BGFD</link>
+   <guid isPermaLink="false">2026-12-18-LSE-BGFD-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 73 places to #66 (score 70). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>BlackRock Smaller Companies Trust: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-BRSC</link>
+   <guid isPermaLink="false">2026-12-18-LSE-BRSC-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Chemring Group: Rank moved up 26 places to #78 (score 69)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-CHG</link>
+   <guid isPermaLink="false">2026-12-18-LSE-CHG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 26 places to #78 (score 69). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Clarkson: Rank moved up 93 places to #41 (score 75)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-CKN</link>
+   <guid isPermaLink="false">2026-12-18-LSE-CKN-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 93 places to #41 (score 75). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Clarkson: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-CKN</link>
+   <guid isPermaLink="false">2026-12-18-LSE-CKN-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Clarkson: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-CKN</link>
+   <guid isPermaLink="false">2026-12-18-LSE-CKN-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cordiant Digital Infrastructure: Rank moved up 53 places to #137 (score 59)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-CORD</link>
+   <guid isPermaLink="false">2026-12-18-LSE-CORD-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 53 places to #137 (score 59). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cordiant Digital Infrastructure: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-CORD</link>
+   <guid isPermaLink="false">2026-12-18-LSE-CORD-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cordiant Digital Infrastructure: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-CORD</link>
+   <guid isPermaLink="false">2026-12-18-LSE-CORD-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Eurowag: Rank moved down 28 places to #250 (score 36)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-EWG</link>
+   <guid isPermaLink="false">2026-12-18-LSE-EWG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 28 places to #250 (score 36). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>HarbourVest Global Private Equity: Rank moved up 41 places to #183 (score 51)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-HVPE</link>
+   <guid isPermaLink="false">2026-12-18-LSE-HVPE-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 41 places to #183 (score 51). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>HarbourVest Global Private Equity: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-HVPE</link>
+   <guid isPermaLink="false">2026-12-18-LSE-HVPE-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>International Public Partnerships: Rank moved up 75 places to #62 (score 71)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-INPP</link>
+   <guid isPermaLink="false">2026-12-18-LSE-INPP-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 75 places to #62 (score 71). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Johnson Service Group: Rank moved down 25 places to #260 (score 33)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-JSG</link>
+   <guid isPermaLink="false">2026-12-18-LSE-JSG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 25 places to #260 (score 33). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>JPMorgan Global Growth &amp; Income: Rank moved up 90 places to #138 (score 59)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-JGGI</link>
+   <guid isPermaLink="false">2026-12-18-LSE-JGGI-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 90 places to #138 (score 59). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>JPMorgan Global Growth &amp; Income: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-JGGI</link>
+   <guid isPermaLink="false">2026-12-18-LSE-JGGI-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Law Debenture: Rank moved up 42 places to #152 (score 57)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-LWDB</link>
+   <guid isPermaLink="false">2026-12-18-LSE-LWDB-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 42 places to #152 (score 57). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Law Debenture: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-LWDB</link>
+   <guid isPermaLink="false">2026-12-18-LSE-LWDB-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Law Debenture: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-LWDB</link>
+   <guid isPermaLink="false">2026-12-18-LSE-LWDB-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Monks Investment Trust: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-MNKS</link>
+   <guid isPermaLink="false">2026-12-18-LSE-MNKS-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Monks Investment Trust: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-MNKS</link>
+   <guid isPermaLink="false">2026-12-18-LSE-MNKS-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Morgan Sindall Group: Rank moved down 36 places to #299 (score 23)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-MGNS</link>
+   <guid isPermaLink="false">2026-12-18-LSE-MGNS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 36 places to #299 (score 23). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Morgan Sindall Group: Closed below its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-MGNS</link>
+   <guid isPermaLink="false">2026-12-18-LSE-MGNS-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed below its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Pacific Horizon Investment Trust: Rank moved up 22 places to #204 (score 46)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-PHI</link>
+   <guid isPermaLink="false">2026-12-18-LSE-PHI-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 22 places to #204 (score 46). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>PPHE Hotel Group: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-PPH</link>
+   <guid isPermaLink="false">2026-12-18-LSE-PPH-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quilter: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-QLT</link>
+   <guid isPermaLink="false">2026-12-18-LSE-QLT-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Rightmove: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-RMV</link>
+   <guid isPermaLink="false">2026-12-18-LSE-RMV-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>RTW Biotech Opportunities: Rank moved down 20 places to #114 (score 63)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-RTW</link>
+   <guid isPermaLink="false">2026-12-18-LSE-RTW-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #114 (score 63). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Schroder Asian Total Return Investment Company: Rank moved down 20 places to #227 (score 41)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-ATR</link>
+   <guid isPermaLink="false">2026-12-18-LSE-ATR-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #227 (score 41). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Serco: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-SRP</link>
+   <guid isPermaLink="false">2026-12-18-LSE-SRP-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>XPS Pensions: Rank moved down 20 places to #146 (score 58)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-XPS</link>
+   <guid isPermaLink="false">2026-12-18-LSE-XPS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #146 (score 58). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Zigup: Rank moved down 20 places to #64 (score 71)</title>
+   <link>https://bullpulse.co.uk/app.html#LSE-ZIG</link>
+   <guid isPermaLink="false">2026-12-18-LSE-ZIG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #64 (score 71). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Accenture: Rank moved down 25 places to #261 (score 50)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ACN</link>
+   <guid isPermaLink="false">2026-12-18-US-ACN-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 25 places to #261 (score 50). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Aflac: Rank moved down 21 places to #288 (score 46)</title>
+   <link>https://bullpulse.co.uk/app.html#US-AFL</link>
+   <guid isPermaLink="false">2026-12-18-US-AFL-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 21 places to #288 (score 46). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Akamai Technologies: Rank moved up 32 places to #267 (score 49)</title>
+   <link>https://bullpulse.co.uk/app.html#US-AKAM</link>
+   <guid isPermaLink="false">2026-12-18-US-AKAM-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 32 places to #267 (score 49). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Archer Daniels Midland: Rank moved down 20 places to #320 (score 41)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ADM</link>
+   <guid isPermaLink="false">2026-12-18-US-ADM-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #320 (score 41). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Ares Management: The 50-day average fell below the 200-day</title>
+   <link>https://bullpulse.co.uk/app.html#US-ARES</link>
+   <guid isPermaLink="false">2026-12-18-US-ARES-cross</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>The 50-day average fell below the 200-day. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Ares Management: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-ARES</link>
+   <guid isPermaLink="false">2026-12-18-US-ARES-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Arthur J. Gallagher &amp; Co.: Rank moved up 20 places to #145 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-AJG</link>
+   <guid isPermaLink="false">2026-12-18-US-AJG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 20 places to #145 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Atmos Energy: Rank moved down 21 places to #387 (score 31)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ATO</link>
+   <guid isPermaLink="false">2026-12-18-US-ATO-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 21 places to #387 (score 31). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Atmos Energy: The 50-day average fell below the 200-day</title>
+   <link>https://bullpulse.co.uk/app.html#US-ATO</link>
+   <guid isPermaLink="false">2026-12-18-US-ATO-cross</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>The 50-day average fell below the 200-day. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Autodesk: Unusual burst of news coverage (30-day tone +0.08)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ADSK</link>
+   <guid isPermaLink="false">2026-12-18-US-ADSK-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.08). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Automatic Data Processing: Rank moved down 28 places to #146 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ADP</link>
+   <guid isPermaLink="false">2026-12-18-US-ADP-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 28 places to #146 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Avery Dennison: Rank moved down 52 places to #290 (score 46)</title>
+   <link>https://bullpulse.co.uk/app.html#US-AVY</link>
+   <guid isPermaLink="false">2026-12-18-US-AVY-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 52 places to #290 (score 46). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Baxter International: Unusual burst of news coverage (30-day tone +0.33)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BAX</link>
+   <guid isPermaLink="false">2026-12-18-US-BAX-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.33). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Berkshire Hathaway: Rank moved up 46 places to #147 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BRKB</link>
+   <guid isPermaLink="false">2026-12-18-US-BRKB-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 46 places to #147 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Block, Inc.: Rank moved down 31 places to #235 (score 53)</title>
+   <link>https://bullpulse.co.uk/app.html#US-XYZ</link>
+   <guid isPermaLink="false">2026-12-18-US-XYZ-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 31 places to #235 (score 53). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Broadcom: Rank moved up 32 places to #280 (score 47)</title>
+   <link>https://bullpulse.co.uk/app.html#US-AVGO</link>
+   <guid isPermaLink="false">2026-12-18-US-AVGO-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 32 places to #280 (score 47). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Brown–Forman: Rank moved up 36 places to #245 (score 52)</title>
+   <link>https://bullpulse.co.uk/app.html#US-BFB</link>
+   <guid isPermaLink="false">2026-12-18-US-BFB-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 36 places to #245 (score 52). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Brown–Forman: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-BFB</link>
+   <guid isPermaLink="false">2026-12-18-US-BFB-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Carnival Corporation: Rank moved up 68 places to #190 (score 59)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CCL</link>
+   <guid isPermaLink="false">2026-12-18-US-CCL-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 68 places to #190 (score 59). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Carnival Corporation: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-CCL</link>
+   <guid isPermaLink="false">2026-12-18-US-CCL-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Casey&#39;s: Rank moved down 33 places to #169 (score 62)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CASY</link>
+   <guid isPermaLink="false">2026-12-18-US-CASY-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 33 places to #169 (score 62). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>CDW Corporation: Rank moved up 85 places to #52 (score 78)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CDW</link>
+   <guid isPermaLink="false">2026-12-18-US-CDW-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 85 places to #52 (score 78). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Chipotle Mexican Grill: Rank moved up 26 places to #291 (score 46)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CMG</link>
+   <guid isPermaLink="false">2026-12-18-US-CMG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 26 places to #291 (score 46). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Chubb Limited: Rank moved down 32 places to #170 (score 62)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CB</link>
+   <guid isPermaLink="false">2026-12-18-US-CB-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 32 places to #170 (score 62). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Cincinnati Financial: Rank moved down 61 places to #171 (score 62)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CINF</link>
+   <guid isPermaLink="false">2026-12-18-US-CINF-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 61 places to #171 (score 62). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Citizens Financial Group: Rank moved down 21 places to #326 (score 40)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CFG</link>
+   <guid isPermaLink="false">2026-12-18-US-CFG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 21 places to #326 (score 40). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Clorox: Rank moved down 24 places to #237 (score 53)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CLX</link>
+   <guid isPermaLink="false">2026-12-18-US-CLX-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 24 places to #237 (score 53). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Colgate-Palmolive: Rank moved down 20 places to #148 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CL</link>
+   <guid isPermaLink="false">2026-12-18-US-CL-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #148 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Comfort Systems USA: Rank moved up 71 places to #218 (score 55)</title>
+   <link>https://bullpulse.co.uk/app.html#US-FIX</link>
+   <guid isPermaLink="false">2026-12-18-US-FIX-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 71 places to #218 (score 55). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Constellation Brands: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-STZ</link>
+   <guid isPermaLink="false">2026-12-18-US-STZ-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Constellation Energy: Rank moved up 36 places to #409 (score 26)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CEG</link>
+   <guid isPermaLink="false">2026-12-18-US-CEG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 36 places to #409 (score 26). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Constellation Energy: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-CEG</link>
+   <guid isPermaLink="false">2026-12-18-US-CEG-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Corpay: Rank moved up 28 places to #14 (score 88)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CPAY</link>
+   <guid isPermaLink="false">2026-12-18-US-CPAY-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 28 places to #14 (score 88). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Crown Castle: Rank moved down 23 places to #200 (score 57)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CCI</link>
+   <guid isPermaLink="false">2026-12-18-US-CCI-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 23 places to #200 (score 57). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>CVS Health: Rank moved down 26 places to #351 (score 36)</title>
+   <link>https://bullpulse.co.uk/app.html#US-CVS</link>
+   <guid isPermaLink="false">2026-12-18-US-CVS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 26 places to #351 (score 36). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Darden Restaurants: Rank moved up 39 places to #23 (score 84)</title>
+   <link>https://bullpulse.co.uk/app.html#US-DRI</link>
+   <guid isPermaLink="false">2026-12-18-US-DRI-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 39 places to #23 (score 84). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Deere &amp; Company: Rank moved up 88 places to #135 (score 65)</title>
+   <link>https://bullpulse.co.uk/app.html#US-DE</link>
+   <guid isPermaLink="false">2026-12-18-US-DE-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 88 places to #135 (score 65). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Deere &amp; Company: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-DE</link>
+   <guid isPermaLink="false">2026-12-18-US-DE-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Devon Energy: Rank moved down 45 places to #328 (score 40)</title>
+   <link>https://bullpulse.co.uk/app.html#US-DVN</link>
+   <guid isPermaLink="false">2026-12-18-US-DVN-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 45 places to #328 (score 40). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Diamondback Energy: Rank moved down 46 places to #298 (score 45)</title>
+   <link>https://bullpulse.co.uk/app.html#US-FANG</link>
+   <guid isPermaLink="false">2026-12-18-US-FANG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 46 places to #298 (score 45). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Dollar Tree: Rank moved up 22 places to #79 (score 73)</title>
+   <link>https://bullpulse.co.uk/app.html#US-DLTR</link>
+   <guid isPermaLink="false">2026-12-18-US-DLTR-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 22 places to #79 (score 73). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Dominion Energy: Rank moved up 78 places to #149 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-D</link>
+   <guid isPermaLink="false">2026-12-18-US-D-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 78 places to #149 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Dominion Energy: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-D</link>
+   <guid isPermaLink="false">2026-12-18-US-D-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Dominion Energy: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-D</link>
+   <guid isPermaLink="false">2026-12-18-US-D-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Dominion Energy: Joined the growing and turning up screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-D</link>
+   <guid isPermaLink="false">2026-12-18-US-D-growth</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the growing and turning up screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Elevance Health: Rank moved down 37 places to #306 (score 44)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ELV</link>
+   <guid isPermaLink="false">2026-12-18-US-ELV-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 37 places to #306 (score 44). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Emerson Electric: Unusual burst of news coverage (30-day tone +0.28)</title>
+   <link>https://bullpulse.co.uk/app.html#US-EMR</link>
+   <guid isPermaLink="false">2026-12-18-US-EMR-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.28). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>EOG Resources: Rank moved up 48 places to #54 (score 78)</title>
+   <link>https://bullpulse.co.uk/app.html#US-EOG</link>
+   <guid isPermaLink="false">2026-12-18-US-EOG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 48 places to #54 (score 78). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>EOG Resources: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-EOG</link>
+   <guid isPermaLink="false">2026-12-18-US-EOG-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Equifax: Unusual burst of news coverage (30-day tone +0.06)</title>
+   <link>https://bullpulse.co.uk/app.html#US-EFX</link>
+   <guid isPermaLink="false">2026-12-18-US-EFX-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.06). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Erie Indemnity: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-ERIE</link>
+   <guid isPermaLink="false">2026-12-18-US-ERIE-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Evergy: Rank moved down 20 places to #150 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-EVRG</link>
+   <guid isPermaLink="false">2026-12-18-US-EVRG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #150 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Eversource Energy: Rank moved up 78 places to #228 (score 54)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ES</link>
+   <guid isPermaLink="false">2026-12-18-US-ES-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 78 places to #228 (score 54). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Eversource Energy: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-ES</link>
+   <guid isPermaLink="false">2026-12-18-US-ES-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>ExxonMobil: Rank moved down 30 places to #161 (score 63)</title>
+   <link>https://bullpulse.co.uk/app.html#US-XOM</link>
+   <guid isPermaLink="false">2026-12-18-US-XOM-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 30 places to #161 (score 63). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>F5, Inc.: Rank moved up 22 places to #98 (score 71)</title>
+   <link>https://bullpulse.co.uk/app.html#US-FFIV</link>
+   <guid isPermaLink="false">2026-12-18-US-FFIV-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 22 places to #98 (score 71). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>FedEx: Rank moved up 37 places to #105 (score 70)</title>
+   <link>https://bullpulse.co.uk/app.html#US-FDX</link>
+   <guid isPermaLink="false">2026-12-18-US-FDX-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 37 places to #105 (score 70). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Flex Ltd.: Rank moved up 21 places to #269 (score 49)</title>
+   <link>https://bullpulse.co.uk/app.html#US-FLEX</link>
+   <guid isPermaLink="false">2026-12-18-US-FLEX-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 21 places to #269 (score 49). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Freeport-McMoRan: Rank moved down 27 places to #419 (score 25)</title>
+   <link>https://bullpulse.co.uk/app.html#US-FCX</link>
+   <guid isPermaLink="false">2026-12-18-US-FCX-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 27 places to #419 (score 25). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Gartner: Rank moved up 46 places to #293 (score 46)</title>
+   <link>https://bullpulse.co.uk/app.html#US-IT</link>
+   <guid isPermaLink="false">2026-12-18-US-IT-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 46 places to #293 (score 46). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Gartner: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-IT</link>
+   <guid isPermaLink="false">2026-12-18-US-IT-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>GE HealthCare: Rank moved down 57 places to #229 (score 54)</title>
+   <link>https://bullpulse.co.uk/app.html#US-GEHC</link>
+   <guid isPermaLink="false">2026-12-18-US-GEHC-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 57 places to #229 (score 54). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>GE Vernova: Rank moved up 91 places to #310 (score 43)</title>
+   <link>https://bullpulse.co.uk/app.html#US-GEV</link>
+   <guid isPermaLink="false">2026-12-18-US-GEV-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 91 places to #310 (score 43). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Gen Digital: Unusual burst of news coverage (30-day tone -0.12)</title>
+   <link>https://bullpulse.co.uk/app.html#US-GEN</link>
+   <guid isPermaLink="false">2026-12-18-US-GEN-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone -0.12). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Generac: Rank moved up 69 places to #109 (score 69)</title>
+   <link>https://bullpulse.co.uk/app.html#US-GNRC</link>
+   <guid isPermaLink="false">2026-12-18-US-GNRC-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 69 places to #109 (score 69). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Generac: Golden cross: the 50-day average moved above the 200-day</title>
+   <link>https://bullpulse.co.uk/app.html#US-GNRC</link>
+   <guid isPermaLink="false">2026-12-18-US-GNRC-cross</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Golden cross: the 50-day average moved above the 200-day. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>General Dynamics: Rank moved down 29 places to #258 (score 51)</title>
+   <link>https://bullpulse.co.uk/app.html#US-GD</link>
+   <guid isPermaLink="false">2026-12-18-US-GD-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 29 places to #258 (score 51). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>GoDaddy: Rank moved down 25 places to #316 (score 42)</title>
+   <link>https://bullpulse.co.uk/app.html#US-GDDY</link>
+   <guid isPermaLink="false">2026-12-18-US-GDDY-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 25 places to #316 (score 42). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>HCA Healthcare: Rank moved down 45 places to #307 (score 44)</title>
+   <link>https://bullpulse.co.uk/app.html#US-HCA</link>
+   <guid isPermaLink="false">2026-12-18-US-HCA-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 45 places to #307 (score 44). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Henry Schein: Rank moved up 46 places to #151 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-HSIC</link>
+   <guid isPermaLink="false">2026-12-18-US-HSIC-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 46 places to #151 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Hewlett Packard Enterprise: Rank moved up 132 places to #41 (score 80)</title>
+   <link>https://bullpulse.co.uk/app.html#US-HPE</link>
+   <guid isPermaLink="false">2026-12-18-US-HPE-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 132 places to #41 (score 80). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Hewlett Packard Enterprise: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-HPE</link>
+   <guid isPermaLink="false">2026-12-18-US-HPE-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Hewlett Packard Enterprise: Joined the growing and turning up screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-HPE</link>
+   <guid isPermaLink="false">2026-12-18-US-HPE-growth</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the growing and turning up screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Honeywell Technologies: Rank moved up 81 places to #240 (score 53)</title>
+   <link>https://bullpulse.co.uk/app.html#US-HON</link>
+   <guid isPermaLink="false">2026-12-18-US-HON-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 81 places to #240 (score 53). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Honeywell Technologies: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-HON</link>
+   <guid isPermaLink="false">2026-12-18-US-HON-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Howmet Aerospace: Rank moved up 25 places to #270 (score 49)</title>
+   <link>https://bullpulse.co.uk/app.html#US-HWM</link>
+   <guid isPermaLink="false">2026-12-18-US-HWM-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 25 places to #270 (score 49). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Interactive Brokers: Rank moved up 24 places to #230 (score 54)</title>
+   <link>https://bullpulse.co.uk/app.html#US-IBKR</link>
+   <guid isPermaLink="false">2026-12-18-US-IBKR-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 24 places to #230 (score 54). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>International Flavors &amp; Fragrances: Rank moved up 57 places to #184 (score 60)</title>
+   <link>https://bullpulse.co.uk/app.html#US-IFF</link>
+   <guid isPermaLink="false">2026-12-18-US-IFF-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 57 places to #184 (score 60). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>International Flavors &amp; Fragrances: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-IFF</link>
+   <guid isPermaLink="false">2026-12-18-US-IFF-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Invesco: Rank moved down 27 places to #301 (score 45)</title>
+   <link>https://bullpulse.co.uk/app.html#US-IVZ</link>
+   <guid isPermaLink="false">2026-12-18-US-IVZ-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 27 places to #301 (score 45). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>IQVIA: Rank moved up 50 places to #71 (score 74)</title>
+   <link>https://bullpulse.co.uk/app.html#US-IQV</link>
+   <guid isPermaLink="false">2026-12-18-US-IQV-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 50 places to #71 (score 74). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Iron Mountain: Unusual burst of news coverage (30-day tone +0.06)</title>
+   <link>https://bullpulse.co.uk/app.html#US-IRM</link>
+   <guid isPermaLink="false">2026-12-18-US-IRM-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.06). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Johnson Controls: Rank moved up 67 places to #139 (score 65)</title>
+   <link>https://bullpulse.co.uk/app.html#US-JCI</link>
+   <guid isPermaLink="false">2026-12-18-US-JCI-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 67 places to #139 (score 65). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Johnson Controls: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-JCI</link>
+   <guid isPermaLink="false">2026-12-18-US-JCI-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Johnson Controls: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-JCI</link>
+   <guid isPermaLink="false">2026-12-18-US-JCI-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Keysight Technologies: Rank moved up 67 places to #84 (score 73)</title>
+   <link>https://bullpulse.co.uk/app.html#US-KEYS</link>
+   <guid isPermaLink="false">2026-12-18-US-KEYS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 67 places to #84 (score 73). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Keysight Technologies: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-KEYS</link>
+   <guid isPermaLink="false">2026-12-18-US-KEYS-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Keysight Technologies: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-KEYS</link>
+   <guid isPermaLink="false">2026-12-18-US-KEYS-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Keysight Technologies: Joined the growing and turning up screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-KEYS</link>
+   <guid isPermaLink="false">2026-12-18-US-KEYS-growth</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the growing and turning up screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Kinder Morgan: Rank moved down 39 places to #162 (score 63)</title>
+   <link>https://bullpulse.co.uk/app.html#US-KMI</link>
+   <guid isPermaLink="false">2026-12-18-US-KMI-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 39 places to #162 (score 63). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Kroger: Rank moved down 35 places to #242 (score 53)</title>
+   <link>https://bullpulse.co.uk/app.html#US-KR</link>
+   <guid isPermaLink="false">2026-12-18-US-KR-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 35 places to #242 (score 53). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Loews Corporation: Rank moved down 22 places to #353 (score 36)</title>
+   <link>https://bullpulse.co.uk/app.html#US-L</link>
+   <guid isPermaLink="false">2026-12-18-US-L-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 22 places to #353 (score 36). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Lowe&#39;s: Rank moved up 62 places to #340 (score 38)</title>
+   <link>https://bullpulse.co.uk/app.html#US-LOW</link>
+   <guid isPermaLink="false">2026-12-18-US-LOW-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 62 places to #340 (score 38). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Lowe&#39;s: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-LOW</link>
+   <guid isPermaLink="false">2026-12-18-US-LOW-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Lowe&#39;s: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-LOW</link>
+   <guid isPermaLink="false">2026-12-18-US-LOW-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>LyondellBasell: Rank moved down 20 places to #329 (score 40)</title>
+   <link>https://bullpulse.co.uk/app.html#US-LYB</link>
+   <guid isPermaLink="false">2026-12-18-US-LYB-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #329 (score 40). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Masco: Rank moved up 24 places to #43 (score 80)</title>
+   <link>https://bullpulse.co.uk/app.html#US-MAS</link>
+   <guid isPermaLink="false">2026-12-18-US-MAS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 24 places to #43 (score 80). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Medtronic: Rank moved down 35 places to #243 (score 53)</title>
+   <link>https://bullpulse.co.uk/app.html#US-MDT</link>
+   <guid isPermaLink="false">2026-12-18-US-MDT-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 35 places to #243 (score 53). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Meta Platforms: Rank moved down 21 places to #323 (score 41)</title>
+   <link>https://bullpulse.co.uk/app.html#US-META</link>
+   <guid isPermaLink="false">2026-12-18-US-META-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 21 places to #323 (score 41). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>MGM Resorts: Rank moved down 20 places to #429 (score 24)</title>
+   <link>https://bullpulse.co.uk/app.html#US-MGM</link>
+   <guid isPermaLink="false">2026-12-18-US-MGM-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #429 (score 24). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Micron Technology: Rank moved down 21 places to #154 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-MU</link>
+   <guid isPermaLink="false">2026-12-18-US-MU-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 21 places to #154 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Microsoft: Rank moved up 71 places to #251 (score 52)</title>
+   <link>https://bullpulse.co.uk/app.html#US-MSFT</link>
+   <guid isPermaLink="false">2026-12-18-US-MSFT-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 71 places to #251 (score 52). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Microsoft: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-MSFT</link>
+   <guid isPermaLink="false">2026-12-18-US-MSFT-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Microsoft: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-MSFT</link>
+   <guid isPermaLink="false">2026-12-18-US-MSFT-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Microsoft: Joined the growing and turning up screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-MSFT</link>
+   <guid isPermaLink="false">2026-12-18-US-MSFT-growth</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the growing and turning up screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Moody&#39;s Corporation: Rank moved up 50 places to #263 (score 50)</title>
+   <link>https://bullpulse.co.uk/app.html#US-MCO</link>
+   <guid isPermaLink="false">2026-12-18-US-MCO-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 50 places to #263 (score 50). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Moody&#39;s Corporation: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-MCO</link>
+   <guid isPermaLink="false">2026-12-18-US-MCO-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Mosaic Company (The): Rank moved down 20 places to #408 (score 27)</title>
+   <link>https://bullpulse.co.uk/app.html#US-MOS</link>
+   <guid isPermaLink="false">2026-12-18-US-MOS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #408 (score 27). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Newmont: Rank moved down 40 places to #372 (score 33)</title>
+   <link>https://bullpulse.co.uk/app.html#US-NEM</link>
+   <guid isPermaLink="false">2026-12-18-US-NEM-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 40 places to #372 (score 33). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>News Corp (Class B): Rank moved down 51 places to #392 (score 30)</title>
+   <link>https://bullpulse.co.uk/app.html#US-NWS</link>
+   <guid isPermaLink="false">2026-12-18-US-NWS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 51 places to #392 (score 30). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Norfolk Southern: Rank moved up 80 places to #164 (score 63)</title>
+   <link>https://bullpulse.co.uk/app.html#US-NSC</link>
+   <guid isPermaLink="false">2026-12-18-US-NSC-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 80 places to #164 (score 63). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Norfolk Southern: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-NSC</link>
+   <guid isPermaLink="false">2026-12-18-US-NSC-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Norfolk Southern: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-NSC</link>
+   <guid isPermaLink="false">2026-12-18-US-NSC-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Norwegian Cruise Line Holdings: Rank moved up 57 places to #382 (score 32)</title>
+   <link>https://bullpulse.co.uk/app.html#US-NCLH</link>
+   <guid isPermaLink="false">2026-12-18-US-NCLH-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 57 places to #382 (score 32). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Norwegian Cruise Line Holdings: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-NCLH</link>
+   <guid isPermaLink="false">2026-12-18-US-NCLH-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Nucor: Rank moved up 41 places to #29 (score 83)</title>
+   <link>https://bullpulse.co.uk/app.html#US-NUE</link>
+   <guid isPermaLink="false">2026-12-18-US-NUE-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 41 places to #29 (score 83). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>NXP Semiconductors: Rank moved up 40 places to #120 (score 67)</title>
+   <link>https://bullpulse.co.uk/app.html#US-NXPI</link>
+   <guid isPermaLink="false">2026-12-18-US-NXPI-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 40 places to #120 (score 67). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Occidental Petroleum: Rank moved down 33 places to #231 (score 54)</title>
+   <link>https://bullpulse.co.uk/app.html#US-OXY</link>
+   <guid isPermaLink="false">2026-12-18-US-OXY-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 33 places to #231 (score 54). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Omnicom Group: Rank moved down 53 places to #252 (score 52)</title>
+   <link>https://bullpulse.co.uk/app.html#US-OMC</link>
+   <guid isPermaLink="false">2026-12-18-US-OMC-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 53 places to #252 (score 52). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Oneok: Rank moved down 29 places to #141 (score 65)</title>
+   <link>https://bullpulse.co.uk/app.html#US-OKE</link>
+   <guid isPermaLink="false">2026-12-18-US-OKE-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 29 places to #141 (score 65). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Packaging Corporation of America: Rank moved down 96 places to #201 (score 57)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PKG</link>
+   <guid isPermaLink="false">2026-12-18-US-PKG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 96 places to #201 (score 57). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Packaging Corporation of America: Closed below its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-PKG</link>
+   <guid isPermaLink="false">2026-12-18-US-PKG-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed below its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Parker Hannifin: Rank moved up 70 places to #264 (score 50)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PH</link>
+   <guid isPermaLink="false">2026-12-18-US-PH-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 70 places to #264 (score 50). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Parker Hannifin: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-PH</link>
+   <guid isPermaLink="false">2026-12-18-US-PH-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Parker Hannifin: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-PH</link>
+   <guid isPermaLink="false">2026-12-18-US-PH-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Parker Hannifin: Joined the growing and turning up screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-PH</link>
+   <guid isPermaLink="false">2026-12-18-US-PH-growth</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the growing and turning up screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Paychex: Rank moved down 32 places to #213 (score 56)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PAYX</link>
+   <guid isPermaLink="false">2026-12-18-US-PAYX-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 32 places to #213 (score 56). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>PayPal: Rank moved down 20 places to #296 (score 46)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PYPL</link>
+   <guid isPermaLink="false">2026-12-18-US-PYPL-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #296 (score 46). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Pinnacle West Capital: Rank moved up 50 places to #214 (score 56)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PNW</link>
+   <guid isPermaLink="false">2026-12-18-US-PNW-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 50 places to #214 (score 56). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>PPG Industries: Rank moved up 22 places to #233 (score 54)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PPG</link>
+   <guid isPermaLink="false">2026-12-18-US-PPG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 22 places to #233 (score 54). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Procter &amp; Gamble: Rank moved down 44 places to #157 (score 64)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PG</link>
+   <guid isPermaLink="false">2026-12-18-US-PG-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 44 places to #157 (score 64). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>PTC Inc.: Unusual burst of news coverage (30-day tone +0.20)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PTC</link>
+   <guid isPermaLink="false">2026-12-18-US-PTC-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.20). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>PulteGroup: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-PHM</link>
+   <guid isPermaLink="false">2026-12-18-US-PHM-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Rank moved up 24 places to #110 (score 69)</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-18-US-PWR-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 24 places to #110 (score 69). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Quanta Services: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-PWR</link>
+   <guid isPermaLink="false">2026-12-18-US-PWR-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Qualcomm: Rank moved down 20 places to #373 (score 33)</title>
+   <link>https://bullpulse.co.uk/app.html#US-QCOM</link>
+   <guid isPermaLink="false">2026-12-18-US-QCOM-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #373 (score 33). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Qnity Electronics: Rank moved up 73 places to #127 (score 66)</title>
+   <link>https://bullpulse.co.uk/app.html#US-Q</link>
+   <guid isPermaLink="false">2026-12-18-US-Q-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 73 places to #127 (score 66). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Ralph Lauren Corporation: Rank moved down 25 places to #271 (score 49)</title>
+   <link>https://bullpulse.co.uk/app.html#US-RL</link>
+   <guid isPermaLink="false">2026-12-18-US-RL-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 25 places to #271 (score 49). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>RTX Corporation: Rank moved up 26 places to #128 (score 66)</title>
+   <link>https://bullpulse.co.uk/app.html#US-RTX</link>
+   <guid isPermaLink="false">2026-12-18-US-RTX-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 26 places to #128 (score 66). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Regions Financial Corporation: Rank moved down 25 places to #396 (score 29)</title>
+   <link>https://bullpulse.co.uk/app.html#US-RF</link>
+   <guid isPermaLink="false">2026-12-18-US-RF-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 25 places to #396 (score 29). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>ResMed|: Rank moved down 20 places to #253 (score 52)</title>
+   <link>https://bullpulse.co.uk/app.html#US-RMD</link>
+   <guid isPermaLink="false">2026-12-18-US-RMD-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #253 (score 52). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Revvity: Unusual burst of news coverage (30-day tone +0.34)</title>
+   <link>https://bullpulse.co.uk/app.html#US-RVTY</link>
+   <guid isPermaLink="false">2026-12-18-US-RVTY-news</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.34). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Roper Technologies: Rank moved down 20 places to #202 (score 57)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ROP</link>
+   <guid isPermaLink="false">2026-12-18-US-ROP-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #202 (score 57). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Royal Caribbean Group: Rank moved up 25 places to #121 (score 67)</title>
+   <link>https://bullpulse.co.uk/app.html#US-RCL</link>
+   <guid isPermaLink="false">2026-12-18-US-RCL-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 25 places to #121 (score 67). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Sandisk: Rank moved down 20 places to #254 (score 52)</title>
+   <link>https://bullpulse.co.uk/app.html#US-SNDK</link>
+   <guid isPermaLink="false">2026-12-18-US-SNDK-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 20 places to #254 (score 52). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>SBA Communications: Rank moved up 36 places to #397 (score 29)</title>
+   <link>https://bullpulse.co.uk/app.html#US-SBAC</link>
+   <guid isPermaLink="false">2026-12-18-US-SBAC-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 36 places to #397 (score 29). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>SBA Communications: Closed back above its 200-day average</title>
+   <link>https://bullpulse.co.uk/app.html#US-SBAC</link>
+   <guid isPermaLink="false">2026-12-18-US-SBAC-trend</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Closed back above its 200-day average. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Schlumberger: Rank moved down 22 places to #318 (score 42)</title>
+   <link>https://bullpulse.co.uk/app.html#US-SLB</link>
+   <guid isPermaLink="false">2026-12-18-US-SLB-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 22 places to #318 (score 42). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Southwest Airlines: Rank moved up 25 places to #285 (score 47)</title>
+   <link>https://bullpulse.co.uk/app.html#US-LUV</link>
+   <guid isPermaLink="false">2026-12-18-US-LUV-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 25 places to #285 (score 47). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Steel Dynamics: Rank moved down 64 places to #255 (score 52)</title>
+   <link>https://bullpulse.co.uk/app.html#US-STLD</link>
+   <guid isPermaLink="false">2026-12-18-US-STLD-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 64 places to #255 (score 52). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Steris: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-STE</link>
+   <guid isPermaLink="false">2026-12-18-US-STE-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Synopsys: Rank moved up 67 places to #180 (score 61)</title>
+   <link>https://bullpulse.co.uk/app.html#US-SNPS</link>
+   <guid isPermaLink="false">2026-12-18-US-SNPS-rank</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 67 places to #180 (score 61). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Synopsys: Joined the early trend changes screen</title>
+   <link>https://bullpulse.co.uk/app.html#US-SNPS</link>
+   <guid isPermaLink="false">2026-12-18-US-SNPS-early</guid>
+   <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Joined the early trend changes screen. BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>
