@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-22",
- "checked": 1828,
+ "asof": "2026-12-23",
+ "checked": 1814,
  "excluded": [
   {
    "id": "LSE-HWG",
@@ -28,62 +28,6 @@
   }
  ],
  "flagged": [
-  {
-   "id": "LSE-PSH",
-   "reason": "price moved +55% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-CLDN",
-   "reason": "price moved +59% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-GDWN",
-   "reason": "price moved -48% on 23 Mar 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-HANA",
-   "reason": "price moved +75% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-HGT",
-   "reason": "price moved +47% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-ICGT",
-   "reason": "price moved +48% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-NAS",
-   "reason": "price moved +59% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-OCI",
-   "reason": "price moved +59% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-PEY",
-   "reason": "price moved +80% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-RPI",
-   "reason": "price moved +47% on 31 Mar 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-ROR",
-   "reason": "price moved +67% on 16 Jul 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-SEIT",
-   "reason": "price moved +205% on 21 Dec 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-TATE",
-   "reason": "price moved +45% on 14 May 2026; history will be re-downloaded in case of an unadjusted split"
-  },
-  {
-   "id": "LSE-VTY",
-   "reason": "price moved -75% on 30 Nov 2026; history will be re-downloaded in case of an unadjusted split"
-  },
   {
    "id": "US-MRNA",
    "reason": "price moved +177% on 19 Aug 2026; history will be re-downloaded in case of an unadjusted split"
@@ -158,20 +102,6 @@
   }
  ],
  "resync": [
-  "uk-psh",
-  "uk-cldn",
-  "uk-gdwn",
-  "uk-hana",
-  "uk-hgt",
-  "uk-icgt",
-  "uk-nas",
-  "uk-oci",
-  "uk-pey",
-  "uk-rpi",
-  "uk-ror",
-  "uk-seit",
-  "uk-tate",
-  "uk-vty",
   "mrna",
   "car",
   "cort",
