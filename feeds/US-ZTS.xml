@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-ZTS.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Zoetis (ZTS)</title>
+  <link>https://bullpulse.co.uk/app.html#US-ZTS</link>
+  <description>Alerts for Zoetis from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Zoetis: Unusual burst of news coverage (30-day tone +0.39)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ZTS</link>
+   <guid isPermaLink="false">2026-12-25-US-ZTS-news</guid>
+   <pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Unusual burst of news coverage (30-day tone +0.39). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Zoetis: Rank moved up 42 places to #389 (score 30)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ZTS</link>
+   <guid isPermaLink="false">2026-12-24-US-ZTS-rank</guid>
+   <pubDate>Thu, 24 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 42 places to #389 (score 30). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Zoetis: Rank moved down 30 places to #417 (score 26)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ZTS</link>
+   <guid isPermaLink="false">2026-12-16-US-ZTS-rank</guid>
+   <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved down 30 places to #417 (score 26). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Zoetis: Rank moved up 29 places to #387 (score 32)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ZTS</link>
+   <guid isPermaLink="false">2026-12-11-US-ZTS-rank</guid>
+   <pubDate>Fri, 11 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 29 places to #387 (score 32). BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Zoetis: Rank moved up 64 places to #416 (score 26)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ZTS</link>
+   <guid isPermaLink="false">2026-12-08-US-ZTS-rank</guid>
+   <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 64 places to #416 (score 26). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>
