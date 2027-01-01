@@ -20,3 +20,7 @@
 {"date":"2026-12-02","name":"Learned weights by market conditions","months":143,"meanDiffIC":-0.0041,"t":-0.0878,"bar":2.4977,"holdoutDiffIC":-0.0343,"passed":false,"weights":{}}
 {"date":"2026-12-02","name":"Learned weights for each market","months":143,"meanDiffIC":-0.0444,"t":-0.3998,"bar":2.4977,"holdoutDiffIC":0,"passed":false,"weights":{}}
 {"date":"2026-12-02","name":"Signals passing the study rule, each market","months":143,"meanDiffIC":-0.0171,"t":-0.5347,"bar":2.4977,"holdoutDiffIC":-0.0412,"passed":false,"weights":{}}
+{"date":"2027-01-01","name":"Learned weights","months":144,"meanDiffIC":-0.079,"t":-1.1216,"bar":2.4977,"holdoutDiffIC":0,"passed":false,"weights":{}}
+{"date":"2027-01-01","name":"Learned weights by market conditions","months":144,"meanDiffIC":-0.0038,"t":-0.0812,"bar":2.4977,"holdoutDiffIC":-0.0093,"passed":false,"weights":{}}
+{"date":"2027-01-01","name":"Learned weights for each market","months":144,"meanDiffIC":-0.046,"t":-0.3905,"bar":2.4977,"holdoutDiffIC":0,"passed":false,"weights":{}}
+{"date":"2027-01-01","name":"Signals passing the study rule, each market","months":144,"meanDiffIC":-0.0137,"t":-0.4302,"bar":2.4977,"holdoutDiffIC":-0.0236,"passed":false,"weights":{}}

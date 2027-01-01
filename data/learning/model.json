@@ -10,53 +10,53 @@
  "calibration": [
   {
    "decile": 1,
-   "prob": 0.488,
-   "n": 11674
+   "prob": 0.49,
+   "n": 11771
   },
   {
    "decile": 2,
-   "prob": 0.491,
-   "n": 11527
+   "prob": 0.492,
+   "n": 11604
   },
   {
    "decile": 3,
-   "prob": 0.491,
-   "n": 11552
+   "prob": 0.492,
+   "n": 11614
   },
   {
    "decile": 4,
-   "prob": 0.491,
-   "n": 11514
+   "prob": 0.492,
+   "n": 11594
   },
   {
    "decile": 5,
-   "prob": 0.491,
-   "n": 11475
+   "prob": 0.492,
+   "n": 11543
   },
   {
    "decile": 6,
-   "prob": 0.491,
-   "n": 11616
+   "prob": 0.492,
+   "n": 11692
   },
   {
    "decile": 7,
-   "prob": 0.491,
-   "n": 11553
+   "prob": 0.492,
+   "n": 11638
   },
   {
    "decile": 8,
-   "prob": 0.491,
-   "n": 11510
+   "prob": 0.492,
+   "n": 11554
   },
   {
    "decile": 9,
-   "prob": 0.493,
-   "n": 11527
+   "prob": 0.492,
+   "n": 11622
   },
   {
    "decile": 10,
-   "prob": 0.501,
-   "n": 11734
+   "prob": 0.499,
+   "n": 11817
   }
  ],
  "tried": [
@@ -65,7 +65,7 @@
   "Learned weights for each market",
   "Signals passing the study rule, each market"
  ],
- "updated": "2026-12-02",
+ "updated": "2027-01-01",
  "changes": [
   {
    "date": "2026-10-29",
