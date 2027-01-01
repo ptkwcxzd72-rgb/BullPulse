@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "checked": 1828,
  "excluded": [
   {
@@ -12,7 +12,7 @@
   },
   {
    "id": "US-TECH",
-   "reason": "last price 2026-12-11 is more than a week old"
+   "reason": "last price 2026-12-01 is more than a week old"
   },
   {
    "id": "US-VAL",
