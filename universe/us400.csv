@@ -1,7 +1,7 @@
 ticker,name,sector,market,cik,provider_ticker,index
 AAON,AAON,Industrials,US,824142,aaon,S&P 400
 ANF,Abercrombie & Fitch,Consumer Discretionary,US,1018840,anf,S&P 400
-AYI,Acuity Brands,Industrials,US,1144215,ayi,S&P 400
+AYI,Acuity Inc.,Industrials,US,1144215,ayi,S&P 400
 WMS,Advanced Drainage Systems,Industrials,US,1604028,wms,S&P 400
 AEIS,Advanced Energy,Information Technology,US,927003,aeis,S&P 400
 ACM,AECOM,Industrials,US,868857,acm,S&P 400
@@ -31,7 +31,7 @@ ATR,AptarGroup,Materials,US,896622,atr,S&P 400
 ARMK,Aramark,Consumer Discretionary,US,1584509,armk,S&P 400
 ARW,Arrow Electronics,Information Technology,US,7536,arw,S&P 400
 ARWR,Arrowhead Pharmaceuticals,Health Care,US,879407,arwr,S&P 400
-ASH,Ashland Global,Materials,US,1674862,ash,S&P 400
+ASH,Ashland Inc.,Materials,US,1674862,ash,S&P 400
 ASB,Associated Bank,Financials,US,7789,asb,S&P 400
 ATI,ATI Inc.,Industrials,US,1018963,ati,S&P 400
 ALV,Autoliv,Consumer Discretionary,US,1034670,alv,S&P 400
@@ -203,7 +203,6 @@ JAZZ,Jazz Pharmaceuticals,Health Care,US,1232524,jazz,S&P 400
 JEF,Jefferies,Financials,US,96223,jef,S&P 400
 JLL,Jones Lang LaSalle,Real Estate,US,1037976,jll,S&P 400
 KBH,KB Home,Consumer Discretionary,US,795266,kbh,S&P 400
-KBR,"KBR, Inc.",Industrials,US,1357615,kbr,S&P 400
 KRC,Kilroy Realty Corp,Real Estate,US,1025996,krc,S&P 400
 KNSL,Kinsale Capital Group,Financials,US,1669162,knsl,S&P 400
 KEX,Kirby Corporation,Industrials,US,56047,kex,S&P 400
@@ -218,6 +217,7 @@ LSTR,Landstar System,Industrials,US,853816,lstr,S&P 400
 LNTH,Lantheus Holdings,Health Care,US,1521036,lnth,S&P 400
 LSCC,Lattice Semiconductor,Information Technology,US,855658,lscc,S&P 400
 LEA,Lear,Consumer Discretionary,US,842162,lea,S&P 400
+LTH,"Life Time, Inc.",Consumer Discretionary,US,1869198,lth,S&P 400
 LECO,Lincoln Electric,Industrials,US,59527,leco,S&P 400
 LAD,Lithia Motors,Consumer Discretionary,US,1023128,lad,S&P 400
 LFUS,Littelfuse,Information Technology,US,889331,lfus,S&P 400
@@ -234,7 +234,7 @@ MMS,Maximus Inc.,Industrials,US,1032220,mms,S&P 400
 MEDP,Medpace,Health Care,US,1668397,medp,S&P 400
 MTG,MGIC Investment Corporation,Financials,US,876437,mtg,S&P 400
 MIDD,Middleby,Industrials,US,769520,midd,S&P 400
-MKSI,MKS Instruments,Information Technology,US,1049502,mksi,S&P 400
+MKSI,MKS Inc.,Information Technology,US,1049502,mksi,S&P 400
 MOH,Molina Healthcare,Health Care,US,1179929,moh,S&P 400
 MOG.A,Moog Inc.,Industrials,US,67887,mog-a,S&P 400
 MORN,"Morningstar, Inc.",Financials,US,1289419,morn,S&P 400
@@ -270,6 +270,7 @@ OVV,Ovintiv,Energy,US,1792580,ovv,S&P 400
 OC,Owens Corning,Industrials,US,1370946,oc,S&P 400
 PK,Park Hotels & Resorts,Real Estate,US,1617406,pk,S&P 400
 PSN,Parsons Corporation,Industrials,US,275880,psn,S&P 400
+PAYC,Paycom,Industrials,US,1590955,payc,S&P 400
 PCTY,Paylocity,Industrials,US,1591698,pcty,S&P 400
 PBF,PBF Energy,Energy,US,1534504,pbf,S&P 400
 PEGA,Pegasystems,Information Technology,US,1013857,pega,S&P 400
@@ -301,7 +302,6 @@ RGEN,Repligen,Health Care,US,730272,rgen,S&P 400
 REXR,Rexford Industrial Realty,Real Estate,US,1571283,rexr,S&P 400
 RH,RH,Consumer Discretionary,US,1528849,rh,S&P 400
 RLI,RLI Corp.,Financials,US,84246,rli,S&P 400
-ROIV,Roivant Sciences,Health Care,US,1635088,roiv,S&P 400
 RGLD,Royal Gold,Materials,US,85535,rgld,S&P 400
 RPM,RPM International,Materials,US,110621,rpm,S&P 400
 RYAN,Ryan Specialty,Financials,US,1849253,ryan,S&P 400
@@ -316,7 +316,6 @@ SIGI,Selective Insurance Group,Financials,US,230557,sigi,S&P 400
 SMTC,Semtech,Information Technology,US,88941,smtc,S&P 400
 ST,Sensata Technologies,Industrials,US,1477294,st,S&P 400
 SCI,Service Corp Intl,Consumer Discretionary,US,89089,sci,S&P 400
-SN,SharkNinja,Consumer Discretionary,US,1957132,sn,S&P 400
 FOUR,Shift4,Financials,US,1794669,four,S&P 400
 SLGN,Silgan Holdings,Materials,US,849869,slgn,S&P 400
 SLAB,Silicon Labs,Information Technology,US,1038074,slab,S&P 400
@@ -333,6 +332,7 @@ SWX,Southwest Gas Corp,Utilities,US,1692115,swx,S&P 400
 SR,Spire,Utilities,US,1126956,sr,S&P 400
 SFM,Sprouts Farmers Market,Consumer Staples,US,1575515,sfm,S&P 400
 SPXC,SPX Technologies,Industrials,US,88205,spxc,S&P 400
+SSNC,SS&C Technologies,Industrials,US,1402436,ssnc,S&P 400
 STAG,STAG Industrial,Real Estate,US,1479094,stag,S&P 400
 SARO,StandardAero,Industrials,US,2025410,saro,S&P 400
 STWD,Starwood Property Trust,Financials,US,1465128,stwd,S&P 400
@@ -346,13 +346,16 @@ FTI,TechnipFMC,Energy,US,1681459,fti,S&P 400
 THC,Tenet Health,Health Care,US,70318,thc,S&P 400
 TEX,Terex,Industrials,US,97216,tex,S&P 400
 TTEK,Tetra Tech,Industrials,US,831641,ttek,S&P 400
+TXCP,Texas Capital Bancshares,Financials,US,1077428,txcp,S&P 400
 TXRH,Texas Roadhouse,Consumer Discretionary,US,1289460,txrh,S&P 400
+TGTX,TG Therapeutics,Health Care,US,1001316,tgtx,S&P 400
 MZTI,The Marzetti Company,Consumer Staples,US,57515,mzti,S&P 400
 THO,Thor Industries,Consumer Discretionary,US,730263,tho,S&P 400
 TKR,Timken,Industrials,US,98362,tkr,S&P 400
 TOST,"Toast, Inc.",Financials,US,1650164,tost,S&P 400
 TOL,Toll Brothers,Consumer Discretionary,US,794170,tol,S&P 400
 TTC,Toro,Industrials,US,737758,ttc,S&P 400
+RIG,Transocean,Energy,US,1451505,rig,S&P 400
 TRU,TransUnion,Industrials,US,1552033,tru,S&P 400
 TNL,Travel + Leisure Co.,Consumer Discretionary,US,1361658,tnl,S&P 400
 TREX,Trex,Industrials,US,1069878,trex,S&P 400
@@ -369,7 +372,6 @@ OLED,Universal Display,Information Technology,US,1005284,oled,S&P 400
 UNM,Unum,Financials,US,5513,unm,S&P 400
 USFD,US Foods,Consumer Staples,US,1665918,usfd,S&P 400
 MTN,Vail Resorts,Consumer Discretionary,US,812011,mtn,S&P 400
-VAL,Valaris,Energy,US,314808,val,S&P 400
 VLY,Valley Bank,Financials,US,714310,vly,S&P 400
 VMI,Valmont Industries,Industrials,US,102729,vmi,S&P 400
 VVV,Valvoline,Consumer Discretionary,US,1674910,vvv,S&P 400
@@ -390,7 +392,6 @@ WCC,WESCO International,Industrials,US,929008,wcc,S&P 400
 WAL,Western Alliance Bancorporation,Financials,US,1212545,wal,S&P 400
 WLK,Westlake Corporation,Materials,US,1262823,wlk,S&P 400
 WEX,WEX Inc.,Financials,US,1309108,wex,S&P 400
-WHR,Whirlpool Corporation,Consumer Discretionary,US,106640,whr,S&P 400
 WING,Wingstop,Consumer Discretionary,US,1636222,wing,S&P 400
 WTFC,Wintrust Financial,Financials,US,1015328,wtfc,S&P 400
 WWD,"Woodward, Inc.",Industrials,US,108312,wwd,S&P 400

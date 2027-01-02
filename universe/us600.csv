@@ -40,7 +40,6 @@ AMPH,"Amphstar Pharmaceuticals, Inc.",Health Care,US,1297184,amph,S&P 600
 ANIP,"ANI Pharmaceuticals, Inc.",Health Care,US,1023024,anip,S&P 600
 APOG,"Apogee Enterprises, Inc.",Industrials,US,6845,apog,S&P 600
 APLE,"Apple Hospitality REIT, Inc.",Real Estate,US,1418121,aple,S&P 600
-ABR,Arbor Realty Trust,Financials,US,1253986,abr,S&P 600
 ARCB,ArcBest Corp.,Industrials,US,894405,arcb,S&P 600
 AROC,"Archrock, Inc.",Energy,US,1389050,aroc,S&P 600
 RCUS,"Arcus Biosciences, Inc.",Health Care,US,1724521,rcus,S&P 600
@@ -57,6 +56,7 @@ ASTH,"Astrana Health, Inc.",Health Care,US,1083446,asth,S&P 600
 AUB,"Atlantic Union Bankshares, Corp.",Financials,US,883948,aub,S&P 600
 AESI,"Atlas Energy Solutions, Inc.",Energy,US,1984060,aesi,S&P 600
 ATMU,Atmus Filtration Technologies Inc.,Industrials,US,1921963,atmu,S&P 600
+AVPT,AvePoint,Information Technology,US,1777921,avpt,S&P 600
 AVA,Avista Corporation,Utilities,US,104918,ava,S&P 600
 ACLS,"Axcelis Technologies, Inc.",Information Technology,US,1113232,acls,S&P 600
 AX,"Axos Financial, Inc.",Financials,US,1299709,ax,S&P 600
@@ -115,7 +115,7 @@ CNK,"Cinemark Holdings, Inc.",Communication Services,US,1385280,cnk,S&P 600
 CHCO,City Holding Company,Financials,US,726854,chco,S&P 600
 CLSK,"CleanSpark, Inc.",Information Technology,US,827876,clsk,S&P 600
 YOU,"Clear Secure, Inc.",Information Technology,US,1856314,you,S&P 600
-CWEN,"Clearway Energy, Inc. (Class C)",Utilities,US,1567683,cwen,S&P 600
+CWEN,"Clearway Energy, Inc.",Utilities,US,1567683,cwen,S&P 600
 CCOI,"Cogent Communications Holdings, Inc.",Communication Services,US,1158324,ccoi,S&P 600
 CNS,"Cohen & Steers, Inc.",Financials,US,1284812,cns,S&P 600
 COHU,"Cohu, Inc.",Information Technology,US,21535,cohu,S&P 600
@@ -156,7 +156,6 @@ DIOD,Diodes Incorporated,Information Technology,US,29002,diod,S&P 600
 DFIN,"Donnelley Financial Solutions, Inc.",Financials,US,1669811,dfin,S&P 600
 LPG,Dorian LPG Ltd.,Energy,US,1596993,lpg,S&P 600
 DORM,"Dorman Products, Inc.",Consumer Discretionary,US,868780,dorm,S&P 600
-DV,DoubleVerify Holdings Inc.,Communication Services,US,1819928,dv,S&P 600
 DEI,Douglas Emmett,Real Estate,US,1364250,dei,S&P 600
 DFH,"Dream Finders Homes, Inc.",Consumer Discretionary,US,1825088,dfh,S&P 600
 DXC,DXC Technology,Information Technology,US,1688568,dxc,S&P 600
@@ -207,6 +206,7 @@ FOXF,Fox Factory,Consumer Discretionary,US,1424929,foxf,S&P 600
 FBRT,"Franklin BSP Realty Trust, Inc.",Real Estate,US,1562528,fbrt,S&P 600
 FELE,Franklin Electric,Industrials,US,38725,fele,S&P 600
 FRPT,Freshpet,Consumer Staples,US,1611647,frpt,S&P 600
+FRSH,Freshworks,Information Technology,US,1544522,frsh,S&P 600
 FTDR,"Frontdoor, Inc.",Consumer Discretionary,US,1727263,ftdr,S&P 600
 FULT,Fulton Financial Corporation,Financials,US,700564,fult,S&P 600
 GIII,"G-III Apparel Group, Ltd.",Consumer Discretionary,US,821002,giii,S&P 600
@@ -245,12 +245,15 @@ HTH,Hilltop Holdings Inc.,Financials,US,1265131,hth,S&P 600
 HNI,HNI Corporation,Industrials,US,48287,hni,S&P 600
 HOPE,"Hope Bancorp, Inc.",Financials,US,1128361,hope,S&P 600
 HMN,Horace Mann Educators Corporation,Financials,US,850141,hmn,S&P 600
+HHH,Howard Hughes Holdings,Real Estate,US,1981792,hhh,S&P 600
 HUBG,"Hub Group, Inc.",Industrials,US,940942,hubg,S&P 600
+HURN,Huron Consulting Group,Industrials,US,1289848,hurn,S&P 600
 ICHR,"Ichor Holdings, Ltd.",Information Technology,US,1652535,ichr,S&P 600
 ICUI,ICU Medical,Health Care,US,883984,icui,S&P 600
 PI,"Impinj, Inc.",Information Technology,US,1114995,pi,S&P 600
 INDB,Independent Bank Corp.,Financials,US,776901,indb,S&P 600
 NGVT,"Ingevity, Corp.",Materials,US,1653477,ngvt,S&P 600
+INGM,Ingram Micro Holding Corp.,Information Technology,US,1897762,ingm,S&P 600
 IOSP,"Innospec, Inc.",Materials,US,1054905,iosp,S&P 600
 IIPR,"Innovative Industrial Properties, Inc.",Real Estate,US,1677576,iipr,S&P 600
 INVX,"Innovex International, Inc.",Energy,US,1042893,invx,S&P 600
@@ -264,7 +267,6 @@ IPAR,"Inter Parfums, Inc.",Consumer Staples,US,822663,ipar,S&P 600
 TILE,"Interface, Inc.",Industrials,US,715787,tile,S&P 600
 INSW,"International Seaways, Inc.",Energy,US,1679049,insw,S&P 600
 IVT,InvenTrust Properties,Real Estate,US,1307748,ivt,S&P 600
-IRDM,Iridium Communications,Communication Services,US,1418819,irdm,S&P 600
 ITRI,"Itron, Inc.",Information Technology,US,780571,itri,S&P 600
 JJSF,J&J Snack Foods Corp.,Consumer Staples,US,785956,jjsf,S&P 600
 JXN,"Jackson Financial, Inc.",Financials,US,1822993,jxn,S&P 600
@@ -296,7 +298,6 @@ LZ,"LegalZoom.com, Inc.",Industrials,US,1286139,lz,S&P 600
 LMAT,LeMaitre Vascular,Health Care,US,1158895,lmat,S&P 600
 LGIH,LGI Homes,Consumer Discretionary,US,1580670,lgih,S&P 600
 LBRT,"Liberty Energy, Inc.",Energy,US,1694028,lbrt,S&P 600
-LTH,"Life Time Group Holdings, Inc.",Consumer Discretionary,US,1869198,lth,S&P 600
 LIF,Life360,Information Technology,US,1581760,lif,S&P 600
 LFST,Lifestance Health,Health Care,US,1845257,lfst,S&P 600
 LGND,"Ligand Pharmaceuticals, Inc.",Health Care,US,886163,lgnd,S&P 600
@@ -305,6 +306,7 @@ LNN,Lindsay Corporation,Materials,US,836157,lnn,S&P 600
 LQDA,Liquidia Corporation,Health Care,US,1819576,lqda,S&P 600
 LQDT,"Liquidity Services, Inc.",Industrials,US,1235468,lqdt,S&P 600
 LKQ,LKQ Corporation,Consumer Discretionary,US,1065696,lkq,S&P 600
+LOAR,"Loar Holdings, Inc.",Industrials,US,2000178,loar,S&P 600
 LTC,"LTC Properties, Inc.",Real Estate,US,887905,ltc,S&P 600
 LUMN,Lumen Technologies,Communication Services,US,18926,lumn,S&P 600
 LYFT,"Lyft, Inc.",Industrials,US,1759509,lyft,S&P 600
@@ -314,8 +316,6 @@ MGY,"Magnolia Oil & Gas, Corp.",Energy,US,1698990,mgy,S&P 600
 MAN,ManpowerGroup,Industrials,US,871763,man,S&P 600
 MARA,"MARA Holdings, Inc.",Information Technology,US,1507605,mara,S&P 600
 MMI,"Marcus & Millichap, Inc.",Real Estate,US,1578732,mmi,S&P 600
-HZO,"MarineMax, Inc.",Consumer Discretionary,US,1057060,hzo,S&P 600
-MKTX,MarketAxess,Financials,US,1278021,mktx,S&P 600
 VAC,Marriott Vacations Worldwide,Consumer Discretionary,US,1524358,vac,S&P 600
 MRTN,"Marten Transport, Ltd.",Industrials,US,799167,mrtn,S&P 600
 MBC,"MasterBrand, Inc.",Industrials,US,1941365,mbc,S&P 600
@@ -324,6 +324,7 @@ MTRN,Materion Corp.,Materials,US,1104657,mtrn,S&P 600
 MATX,"Matson, Inc.",Industrials,US,3453,matx,S&P 600
 MATW,Matthews International Corporation,Consumer Discretionary,US,63296,matw,S&P 600
 MXL,"MaxLinear, Inc.",Information Technology,US,1288469,mxl,S&P 600
+MGRC,McGrath RentCorp,Industrials,US,752714,mgrc,S&P 600
 MDU,"MDU Resources Group, Inc.",Utilities,US,67716,mdu,S&P 600
 MPT,Medical Properties Trust,Real Estate,US,1287865,mpt,S&P 600
 MBIN,Merchants Bancorp,Financials,US,1629019,mbin,S&P 600
@@ -344,6 +345,7 @@ MC,Moelis & Company,Financials,US,1596967,mc,S&P 600
 MHK,Mohawk Industries,Consumer Discretionary,US,851968,mhk,S&P 600
 MCRI,"Monarch Casino & Resort, Inc.",Consumer Discretionary,US,907242,mcri,S&P 600
 MSGK,MSG Knickerbockers Corp.,Communication Services,US,1636519,msgk,S&P 600
+MSGR,MSG Rangers Corp.,Communication Services,US,2132873,msgr,S&P 600
 MWA,Mueller Water Products,Industrials,US,1350593,mwa,S&P 600
 MYRG,"MYR Group, Inc.",Industrials,US,700923,myrg,S&P 600
 NABL,"N-able, Inc.",Information Technology,US,1834488,nabl,S&P 600
@@ -374,10 +376,10 @@ NWN,NW Natural,Utilities,US,1733998,nwn,S&P 600
 OI,"O-I Glass, Inc.",Materials,US,812074,oi,S&P 600
 OII,"Oceaneering International, Inc.",Energy,US,73756,oii,S&P 600
 OFG,OFG Bancorp,Financials,US,1030469,ofg,S&P 600
+OLN,Olin Corporation,Materials,US,74303,oln,S&P 600
 OMCL,Omnicell,Health Care,US,926326,omcl,S&P 600
 OSW,OneSpaWorld Holdings Limited,Consumer Discretionary,US,1758488,osw,S&P 600
 OPLN,"OPENLANE, Inc.",Industrials,US,1395942,opln,S&P 600
-OGN,Organon & Co.,Health Care,US,1821825,ogn,S&P 600
 OSIS,"OSI Systems, Inc.",Information Technology,US,1039065,osis,S&P 600
 OTTR,Otter Tail Corporation,Utilities,US,1466593,ottr,S&P 600
 OUT,Outfront Media,Real Estate,US,1579877,out,S&P 600
@@ -388,7 +390,6 @@ PRK,Park National Corp.,Financials,US,805676,prk,S&P 600
 CASH,"Pathward Financial, Inc.",Financials,US,907471,cash,S&P 600
 PATK,"Patrick Industries, Inc.",Consumer Discretionary,US,76605,patk,S&P 600
 PTEN,"Patterson-UTI Energy, Inc.",Energy,US,889900,pten,S&P 600
-PAYC,Paycom,Industrials,US,1590955,payc,S&P 600
 PAYO,Payoneer Global Inc.,Financials,US,1845815,payo,S&P 600
 CNXN,"PC Connection, Inc.",Information Technology,US,1050377,cnxn,S&P 600
 PDFS,"PDF Solutions, Inc.",Information Technology,US,1120914,pdfs,S&P 600
@@ -445,7 +446,8 @@ RITM,Rithm Capital,Financials,US,1556593,ritm,S&P 600
 RHI,Robert Half,Industrials,US,315213,rhi,S&P 600
 ROG,Rogers Corporation,Information Technology,US,84748,rog,S&P 600
 RES,"RPC, Inc.",Energy,US,742278,res,S&P 600
-RUSHA,Rush Enterprises,Industrials,US,1012019,rusha,S&P 600
+RUSHA,Rush Enterprises (Class A),Industrials,US,1012019,rusha,S&P 600
+RUSHB,Rush Enterprises (Class B),Industrials,US,1012019,rushb,S&P 600
 RSI,"Rush Street Interactive, Inc.",Consumer Discretionary,US,1793659,rsi,S&P 600
 RXO,"RXO, Inc.",Industrials,US,1929561,rxo,S&P 600
 RHP,Ryman Hospitality Properties,Real Estate,US,1040829,rhp,S&P 600
@@ -495,17 +497,17 @@ STRA,"Strategic Education, Inc.",Consumer Discretionary,US,1013934,stra,S&P 600
 LRN,"Stride, Inc.",Consumer Discretionary,US,1157408,lrn,S&P 600
 RUN,Sunrun,Industrials,US,1469367,run,S&P 600
 SHO,"Sunstone Hotel Investors, Inc.",Real Estate,US,1295810,sho,S&P 600
-SUPN,"Supernus, Inc.",Health Care,US,1625297,supn,S&P 600
+SUPN,"Supernus, Inc",Health Care,US,1625297,supn,S&P 600
 SLVM,Sylvamo Corp.,Materials,US,1856485,slvm,S&P 600
 TALO,"Talos Energy, Inc.",Energy,US,1724965,talo,S&P 600
 TNDM,Tandem Diabetes Care,Health Care,US,1438133,tndm,S&P 600
 SKT,"Tanger Factory Outlet Centers, Inc.",Real Estate,US,899715,skt,S&P 600
 TFX,Teleflex,Health Care,US,96943,tfx,S&P 600
 TDS,"Telephone and Data Systems, Inc.",Communication Services,US,1051512,tds,S&P 600
+TENB,"Tenable, Inc.",Information Technology,US,1660280,tenb,S&P 600
 TNC,Tennant Company,Industrials,US,97134,tnc,S&P 600
 TDC,Teradata,Information Technology,US,816761,tdc,S&P 600
 TRNO,Terreno Realty Corporation,Real Estate,US,1476150,trno,S&P 600
-TGTX,"TG Therapeutics, Inc.",Health Care,US,1001316,tgtx,S&P 600
 ANDE,"The Andersons, Inc.",Consumer Staples,US,821026,ande,S&P 600
 TBBK,"The Bancorp, Inc.",Financials,US,1295401,tbbk,S&P 600
 BKE,"The Buckle, Inc.",Consumer Discretionary,US,885245,bke,S&P 600
@@ -575,6 +577,7 @@ WINA,Winmark,Consumer Discretionary,US,908315,wina,S&P 600
 WGO,"Winnebago Industries, Inc.",Consumer Discretionary,US,107687,wgo,S&P 600
 WT,"WisdomTree Investments, Inc.",Financials,US,880631,wt,S&P 600
 WWW,"Wolverine World Wide, Inc.",Consumer Discretionary,US,110471,www,S&P 600
+WK,Workiva,Information Technology,US,1445305,wk,S&P 600
 WRLD,World Acceptance Corporation,Financials,US,108385,wrld,S&P 600
 WKC,World Kinect Corporation,Energy,US,789460,wkc,S&P 600
 WOR,Worthington Enterprises,Industrials,US,108516,wor,S&P 600
