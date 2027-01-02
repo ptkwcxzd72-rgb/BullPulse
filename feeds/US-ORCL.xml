@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <atom:link href="https://bullpulse.co.uk/feeds/US-ORCL.xml" rel="self" type="application/rss+xml"></atom:link>
+  <title>BullPulse: Oracle Corporation (ORCL)</title>
+  <link>https://bullpulse.co.uk/app.html#US-ORCL</link>
+  <description>Alerts for Oracle Corporation from the BullPulse nightly screen.</description>
+  <ttl>720</ttl>
+  <item>
+   <title>Oracle Corporation: New results filed: revenue +37.6% year on year</title>
+   <link>https://bullpulse.co.uk/app.html#US-ORCL</link>
+   <guid isPermaLink="false">2026-12-22-US-ORCL-results</guid>
+   <pubDate>Tue, 22 Dec 2026 22:00:00 +0000</pubDate>
+   <description>New results filed: revenue +37.6% year on year. BullPulse is a research screen, not investment advice.</description>
+  </item>
+  <item>
+   <title>Oracle Corporation: Rank moved up 37 places to #451 (score 18)</title>
+   <link>https://bullpulse.co.uk/app.html#US-ORCL</link>
+   <guid isPermaLink="false">2026-12-16-US-ORCL-rank</guid>
+   <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
+   <description>Rank moved up 37 places to #451 (score 18). BullPulse is a research screen, not investment advice.</description>
+  </item>
+ </channel>
+</rss>
